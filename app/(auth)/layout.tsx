@@ -5,7 +5,7 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
     <main className="setup-page">
       <div className="instruction-card setup-card" style={{ maxWidth: 440 }}>
         <Owl className="instruction-owl" />
-        <span className="eyebrow">CAP REVISIONS · EST DE SAFI</span>
+        <span className="eyebrow">CHOUETTE · EST DE SAFI</span>
         {children}
       </div>
     </main>

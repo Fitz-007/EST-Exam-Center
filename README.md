@@ -1,4 +1,4 @@
-# Cap Révisions
+# Chouette
 
 Application Next.js pour réviser les examens de l’EST de Safi. L’interface est en français et fonctionne avec les données du dossier `data`.
 

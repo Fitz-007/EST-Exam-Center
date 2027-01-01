@@ -1,0 +1,33 @@
+<svg width="600" height="168" viewBox="0 0 600 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chouette — EST de Safi">
+  <defs>
+    <linearGradient id="ltile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#63d80a"/>
+      <stop offset="1" stop-color="#45ad00"/>
+    </linearGradient>
+    <filter id="lsh" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#2b6a00" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <!-- mark -->
+  <g filter="url(#lsh)">
+    <rect x="18" y="16" width="136" height="136" rx="38" fill="url(#ltile)"/>
+    <rect x="18" y="16" width="136" height="136" rx="38" fill="#ffffff" opacity="0.10"/>
+  </g>
+  <g transform="translate(86,86) scale(0.63) translate(-90,-90)">
+    <path d="M38 61 Q13 78 20 115 Q26 132 44 111Z M140 61 Q165 78 160 115 Q155 132 137 111Z" fill="#eafbe0"/>
+    <path d="M36 51 Q29 29 37 20 Q52 23 65 37 Q90 29 116 37 Q132 22 144 20 Q152 33 143 53 Q155 73 151 105 Q147 151 91 154 Q36 151 29 108 Q25 74 36 51Z" fill="#ffffff"/>
+    <ellipse cx="90" cy="111" rx="39" ry="35" fill="#eafbe0"/>
+    <path d="M65 113 l5 5 5-5 M85 118 l5 5 5-5 M105 113 l5 5 5-5" fill="none" stroke="#c9e8ac" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="62" cy="69" rx="25" ry="28" fill="#ffffff"/><ellipse cx="118" cy="69" rx="25" ry="28" fill="#ffffff"/>
+    <ellipse cx="69" cy="70" rx="10" ry="14" fill="#34434a"/><ellipse cx="111" cy="70" rx="10" ry="14" fill="#34434a"/>
+    <circle cx="72" cy="65" r="3.5" fill="#fff"/><circle cx="114" cy="65" r="3.5" fill="#fff"/>
+    <path d="M80 84 Q90 78 100 84 L92 97 Q90 100 88 97Z" fill="#ff9600"/>
+    <path d="M43 43 Q55 36 69 42 M111 42 Q125 36 138 43" stroke="#d6efc2" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M47 145 Q38 158 54 160 L73 159 Q80 153 73 145Z M107 145 Q99 159 109 160 L128 160 Q143 157 132 145Z" fill="#ff9600"/>
+  </g>
+  <!-- wordmark -->
+  <text x="186" y="82" font-family="Nunito, 'Trebuchet MS', system-ui, sans-serif" font-weight="900" font-size="54" letter-spacing="-2" fill="#358c13">Chouette</text>
+  <rect x="188" y="98" width="46" height="6" rx="3" fill="#1cb0f6"/>
+  <text x="244" y="104" font-family="Nunito, 'Trebuchet MS', system-ui, sans-serif" font-weight="800" font-size="16" letter-spacing="3.4" fill="#617379">EST DE SAFI</text>
+  <text x="186" y="132" font-family="Nunito, 'Trebuchet MS', system-ui, sans-serif" font-weight="700" font-size="17" letter-spacing="0.2" fill="#8a9aa0">Centre d’examens · Révisions interactives</text>
+</svg>

@@ -1,5 +1,5 @@
 export function Owl({ className = '' }: { className?: string }) {
-  return <svg className={className} viewBox="0 0 180 180" role="img" aria-label="Hibou vert, mascotte de Cap Révisions">
+  return <svg className={className} viewBox="0 0 180 180" role="img" aria-label="Hibou vert, mascotte de Chouette">
     <ellipse cx="90" cy="163" rx="55" ry="9" fill="#256b3b" opacity=".18"/>
     <path d="M47 145 Q38 158 54 160 L73 159 Q80 153 73 145Z M107 145 Q99 159 109 160 L128 160 Q143 157 132 145Z" fill="#ff9600"/>
     <path d="M38 61 Q13 78 20 115 Q26 132 44 111Z M140 61 Q165 78 160 115 Q155 132 137 111Z" fill="#42ad12"/>

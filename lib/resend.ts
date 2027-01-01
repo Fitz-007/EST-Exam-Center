@@ -41,7 +41,7 @@ export function emailTemplate(content: string, greeting?: string) {
 <div style="max-width:560px;margin:0 auto;padding:32px 24px;">
   <div style="text-align:center;margin-bottom:24px;">
     <div style="display:inline-block;background:#e5f8d5;border-radius:15px;padding:10px 16px;margin-bottom:8px;">
-      <span style="color:#58cc02;font-size:24px;font-weight:900;">Cap Révisions</span>
+      <span style="color:#58cc02;font-size:24px;font-weight:900;">Chouette</span>
     </div>
     <p style="font-size:11px;color:#777;font-weight:800;letter-spacing:.15em;margin:4px 0 0;">CENTRE D'EXAMENS · EST DE SAFI</p>
   </div>

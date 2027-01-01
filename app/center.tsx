@@ -223,7 +223,7 @@ export default function Center({ exams, serverProfile, serverAttempts, serverDay
 
   return <div className={`app-shell ${store.theme === 'dark' ? 'dark' : ''} ${screen === 'quiz' ? 'taking-quiz' : ''}`}>
     <aside className="sidebar">
-      <button className="brand" onClick={() => navigate('exams')}><span className="brand-mark"><Owl/></span><span>Cap Révisions<small>EST DE SAFI</small></span></button>
+      <button className="brand" onClick={() => navigate('exams')}><span className="brand-mark"><Owl/></span><span>Chouette<small>EST DE SAFI</small></span></button>
       <div className="side-label">ESPACE ÉTUDIANT</div>
       <nav className="side-nav">{nav.map(([key, label, icon]) => <button key={key} className={currentNav === key ? 'active' : ''} onClick={() => navigate(key)}><Icon name={icon}/>{label}</button>)}</nav>
       {adminUser && <a href="/admin" style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '10px 14px', margin: '4px 6px', borderRadius: 12, background: 'var(--green)', color: 'white', fontWeight: 800, fontSize: 14, textDecoration: 'none', justifyContent: 'center' }}><Icon name="crown" size={18}/>Administration</a>}
