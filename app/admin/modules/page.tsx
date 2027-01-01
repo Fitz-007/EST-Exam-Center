@@ -1,25 +1,9 @@
-import { createServiceClient } from '@/lib/supabase/server';
+import examJson from '../../../data/exams.json';
+import type { Exam } from '@/lib/model';
+import { modules, publishedExams } from '@/lib/academics';
 
 export default async function AdminModulesPage() {
-  const supabase = await createServiceClient();
-
-  const { data: modules } = await supabase
-    .from('modules')
-    .select('slug, name, semester_id, display_order, icon, published')
-    .order('semester_id')
-    .order('display_order');
-
-  const { data: examCounts } = await supabase
-    .from('exams')
-    .select('module_id, published');
-
-  const countMap = new Map<string, { total: number; published: number }>();
-  for (const e of examCounts ?? []) {
-    const existing = countMap.get(e.module_id) ?? { total: 0, published: 0 };
-    existing.total++;
-    if (e.published) existing.published++;
-    countMap.set(e.module_id, existing);
-  }
+  const exams = examJson as Exam[];
 
   const semesterLabels: Record<number, string> = { 1: 'S1 — 1re année', 2: 'S2 — 1re année', 3: 'S3 — 2e année', 4: 'S4 — 2e année' };
 
@@ -31,25 +15,26 @@ export default async function AdminModulesPage() {
       </div>
 
       {[1, 2, 3, 4].map(semId => {
-        const semModules = (modules ?? []).filter(m => m.semester_id === semId);
+        const semModules = modules.filter(m => m.semester === semId);
         if (!semModules.length) return null;
         return (
           <div key={semId} style={{ marginBottom: 24 }}>
             <h2 style={{ fontSize: 18, marginBottom: 12 }}>{semesterLabels[semId]}</h2>
             <div style={{ display: 'grid', gap: 8 }}>
               {semModules.map(m => {
-                const counts = countMap.get(m.slug) ?? { total: 0, published: 0 };
+                const published = publishedExams(m, exams);
+                const total = exams.filter(e => e.moduleId ? e.moduleId === m.slug : m.exams.includes(e.id)).length;
                 return (
                   <div key={m.slug} className="panel" style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '12px 16px' }}>
                     <span className="subject-icon" style={{ fontSize: 20 }}>{m.icon}</span>
                     <div style={{ flex: 1 }}>
                       <strong>{m.name}</strong>
                       <p className="muted" style={{ fontSize: 13 }}>
-                        {counts.total} examen(s) · {counts.published} publié(s)
+                        {total} examen(s) · {published.length} publié(s)
                       </p>
                     </div>
-                    <span className={`status-pill ${counts.published > 0 ? 'complete' : ''}`}>
-                      {counts.published > 0 ? 'Actif' : 'Vide'}
+                    <span className={`status-pill ${published.length > 0 ? 'complete' : ''}`}>
+                      {published.length > 0 ? 'Actif' : 'Vide'}
                     </span>
                   </div>
                 );

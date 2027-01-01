@@ -1,23 +1,26 @@
 import { createServiceClient } from '@/lib/supabase/server';
 import { Icon } from '../owl';
+import examData from '../../data/exams.json';
+import type { Exam } from '@/lib/model';
+import { modules, publishedExams } from '@/lib/academics';
 
 export default async function AdminDashboard() {
   const supabase = await createServiceClient();
+  const exams = examData as Exam[];
+
+  const totalExams = exams.filter(e => e.published !== false).length;
+  const totalModules = modules.length;
 
   const [
     { count: totalStudents },
     { count: year1Students },
     { count: year2Students },
     { count: totalAttempts },
-    { count: totalExams },
-    { count: totalModules },
   ] = await Promise.all([
     supabase.from('profiles').select('*', { count: 'exact', head: true }).eq('role', 'student'),
     supabase.from('profiles').select('*', { count: 'exact', head: true }).eq('role', 'student').eq('year', 1),
     supabase.from('profiles').select('*', { count: 'exact', head: true }).eq('role', 'student').eq('year', 2),
     supabase.from('attempts').select('*', { count: 'exact', head: true }).not('submitted_at', 'is', null),
-    supabase.from('exams').select('*', { count: 'exact', head: true }).eq('published', true),
-    supabase.from('modules').select('*', { count: 'exact', head: true }),
   ]);
 
   const { data: recentAttempts } = await supabase
