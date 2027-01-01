@@ -34,6 +34,15 @@ function scramble<T>(list: T[], seed: string): T[] {
   // Ne jamais laisser l'ordre d'origine (sinon une question « remettez dans l'ordre » reste déjà résolue).
   return out.every((v, i) => v === list[i]) ? [...out.slice(1), out[0]] : out;
 }
+// Mélange déterministe des propositions d'un QCM (sans garantie de non-identité) : évite que
+// la bonne réponse soit systématiquement la première de la liste. Le tri se fait par valeur, donc
+// la correction (qui compare la valeur choisie, pas sa position) reste inchangée.
+function shuffleOptions(list: string[], seed: string): string[] {
+  if (!list || list.length < 2) return (list ?? []).slice();
+  return list.map((v, i) => [v, i] as [string, number])
+    .sort((a, b) => seedHash(seed + '|' + a[0] + '|' + a[1]) - seedHash(seed + '|' + b[0] + '|' + b[1]))
+    .map(x => x[0]);
+}
 
 export function fieldsFor(q: Question): Field[] {
   const r = q.raw;
@@ -64,8 +73,8 @@ export function fieldsFor(q: Question): Field[] {
       label: row.filter(v => !v.startsWith('=')).join(' · '), kind: 'text' as const, expected: q.answer[i++] ?? c.slice(1),
     })));
   }
-  if (q.type === 'multi') return [{ kind: 'multi', options: q.options, expected: q.answer }];
-  if (q.type === 'single' || q.type === 'vf') return [{ kind: 'single', options: q.options, expected: Array.isArray(q.answer) ? q.answer[0] : q.answer }];
+  if (q.type === 'multi') return [{ kind: 'multi', options: shuffleOptions(q.options, 'opt:' + q.id), expected: q.answer }];
+  if (q.type === 'single' || q.type === 'vf') return [{ kind: 'single', options: shuffleOptions(q.options, 'opt:' + q.id), expected: Array.isArray(q.answer) ? q.answer[0] : q.answer }];
   const expected = Array.isArray(q.answer) ? q.answer[0] : String(q.answer ?? '');
   return [{ kind: 'text', expected, accept: [...new Set([...(Array.isArray(q.answer) ? q.answer : [expected]), ...(r.accept ?? [])])] }];
 }
