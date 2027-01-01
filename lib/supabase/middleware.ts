@@ -3,6 +3,8 @@ import { NextResponse, type NextRequest } from 'next/server';
 
 export async function updateSession(request: NextRequest) {
   const pathname = request.nextUrl.pathname;
+  // Signal de rechargement : endpoint public, jamais redirigé (sondé par toutes les pages, même avant connexion).
+  if (pathname === '/api/site-control') return NextResponse.next({ request });
   const isAuthRoute = pathname.startsWith('/login') || pathname.startsWith('/signup') || pathname.startsWith('/reset-password') || pathname.startsWith('/auth/');
   const isSetupRoute = pathname === '/setup';
   const hasAccount = request.cookies.has('exam_center_has_account');
