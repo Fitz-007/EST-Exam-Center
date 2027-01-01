@@ -1,49 +1,67 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { createClient } from '@/lib/supabase/client';
 
-type Signal = { message?: string; seconds?: number; at?: number };
+type Signal = { fired: boolean; id?: string; message?: string; seconds?: number; remaining?: number };
 
-// Écoute les diffusions « rechargement forcé » envoyées par un administrateur (Supabase Realtime).
-// Montée dans le layout racine : tous les étudiants connectés la reçoivent, quelle que soit la page.
+// Interroge /api/site-control régulièrement. Quand un administrateur déclenche un rechargement
+// (via la page « Rechargement live »), chaque étudiant connecté voit ce message + un compte à
+// rebours, puis sa page se recharge. Le sondage garantit la réception sans socket temps réel.
 export function SiteControl() {
   const [active, setActive] = useState<{ message: string; left: number } | null>(null);
+  const baseline = useRef<string | null>(null);
+  const started = useRef(false);
   const timer = useRef<ReturnType<typeof setInterval> | null>(null);
-  const lastAt = useRef(0);
 
   useEffect(() => {
-    // Ne pas interrompre l'administrateur qui déclenche la diffusion depuis le panneau admin.
+    // Ne pas interrompre l'administrateur qui déclenche le rechargement depuis le panneau admin.
     if (window.location.pathname.startsWith('/admin')) return;
+    let cancelled = false;
 
-    const supabase = createClient();
-    const channel = supabase.channel('site-control');
-    channel
-      .on('broadcast', { event: 'force-reload' }, (payload: { payload: Signal }) => {
-        const sig = payload.payload ?? {};
-        if (sig.at && sig.at === lastAt.current) return; // évite un double déclenchement
-        lastAt.current = sig.at ?? Date.now();
-        const total = Math.min(120, Math.max(1, Math.round(sig.seconds ?? 20) || 20));
-        setActive({ message: sig.message || 'Le site a été mis à jour.', left: total });
-        if (timer.current) clearInterval(timer.current);
-        timer.current = setInterval(() => {
-          setActive(prev => {
-            if (!prev) return prev;
-            const left = prev.left - 1;
-            if (left <= 0) {
-              if (timer.current) clearInterval(timer.current);
-              window.location.reload();
-              return { ...prev, left: 0 };
-            }
-            return { ...prev, left };
-          });
-        }, 1000);
-      })
-      .subscribe();
+    const trigger = (message: string, left: number) => {
+      if (started.current) return;
+      started.current = true;
+      if (left <= 0) { window.location.reload(); return; }
+      setActive({ message, left });
+      timer.current = setInterval(() => {
+        setActive(prev => {
+          if (!prev) return prev;
+          const n = prev.left - 1;
+          if (n <= 0) {
+            if (timer.current) clearInterval(timer.current);
+            window.location.reload();
+            return { ...prev, left: 0 };
+          }
+          return { ...prev, left: n };
+        });
+      }, 1000);
+    };
+
+    const check = async (first: boolean) => {
+      try {
+        const res = await fetch('/api/site-control', { cache: 'no-store' });
+        if (!res.ok || cancelled) return;
+        const sig: Signal = await res.json();
+        if (!sig.fired || !sig.id) return;
+        // Au premier passage, on mémorise le dernier signal sans déclencher (la page vient de charger).
+        if (first || baseline.current === null) { baseline.current = sig.id; return; }
+        if (sig.id !== baseline.current) {
+          baseline.current = sig.id;
+          trigger(sig.message || 'Le site a été mis à jour.', Math.max(0, Math.round(sig.remaining ?? sig.seconds ?? 20)));
+        }
+      } catch { /* réseau indisponible : nouvelle tentative au prochain tour */ }
+    };
+
+    check(true);
+    const poll = setInterval(() => check(false), 10000);
+    const onVisible = () => { if (document.visibilityState === 'visible') check(false); };
+    document.addEventListener('visibilitychange', onVisible);
 
     return () => {
+      cancelled = true;
+      clearInterval(poll);
       if (timer.current) clearInterval(timer.current);
-      supabase.removeChannel(channel);
+      document.removeEventListener('visibilitychange', onVisible);
     };
   }, []);
 
