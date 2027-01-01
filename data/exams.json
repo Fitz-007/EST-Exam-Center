@@ -1,6 +1,7 @@
 [
   {
     "id": "gestion-projets-s3",
+    "moduleId": "gestion-projets",
     "year": 2,
     "subject": "Gestion de projets",
     "title": "Examen d'entraînement",
@@ -2031,6 +2032,7 @@
   },
   {
     "id": "poo-java-s3",
+    "moduleId": "poo",
     "year": 2,
     "subject": "POO Java",
     "title": "Examen d'entraînement",
