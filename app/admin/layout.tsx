@@ -27,6 +27,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
           <Link href="/admin/modules"><button><Icon name="book" /> Modules</button></Link>
           <Link href="/admin/exams"><button><Icon name="award" /> Examens</button></Link>
           <Link href="/admin/broadcast"><button><Icon name="bolt" /> Diffusion email</button></Link>
+          <Link href="/admin/reload"><button><Icon name="restart" /> Rechargement live</button></Link>
           <Link href="/admin/audit"><button><Icon name="flag" /> Journal d'audit</button></Link>
           <Link href="/"><button><Icon name="arrow" /> Retour au centre</button></Link>
         </nav>

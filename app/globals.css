@@ -270,3 +270,47 @@ textarea { min-height: 145px; font: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
+
+/* Superposition « mise à jour du site » : message + compte à rebours avant rechargement forcé */
+.reload-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(15, 23, 20, 0.66);
+  backdrop-filter: blur(4px);
+  animation: reload-fade .25s ease;
+}
+@keyframes reload-fade { from { opacity: 0; } to { opacity: 1; } }
+.reload-card {
+  width: min(440px, 100%);
+  background: #fff;
+  border-radius: 20px;
+  padding: 28px 26px 26px;
+  text-align: center;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
+  border: 2px solid #e5e7eb;
+}
+.reload-ring {
+  width: 96px;
+  height: 96px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: #58cc02;
+  box-shadow: 0 8px 0 #46a302, 0 10px 24px rgba(88, 204, 2, 0.4);
+  animation: reload-pulse 1s ease-in-out infinite;
+}
+.reload-ring span { font-size: 40px; font-weight: 900; line-height: 1; font-variant-numeric: tabular-nums; }
+@keyframes reload-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.06); } }
+.reload-card h2 { margin: 0 0 6px; font-size: 22px; font-weight: 900; color: #1f2937; }
+.reload-message { margin: 0 0 10px; font-size: 16px; line-height: 1.5; color: #374151; }
+.reload-sub { margin: 0 0 18px; font-size: 14px; color: #6b7280; }
+@media (prefers-reduced-motion: reduce) {
+  .reload-ring { animation: none; }
+}

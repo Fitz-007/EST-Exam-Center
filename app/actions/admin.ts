@@ -224,6 +224,36 @@ export async function adminBroadcastEmail(subject: string, message: string, audi
   return { message: `${sent} email(s) envoyé(s) sur ${recipients.length}.${failed ? ` ${failed} en erreur.` : ''}` };
 }
 
+export async function adminBroadcastReload(message: string, seconds: number): Promise<ActionResult> {
+  const { userId, error } = await requireAdmin();
+  if (error) return { error };
+
+  const secs = Math.min(120, Math.max(5, Math.round(seconds) || 20));
+  const text = message.trim() || 'Le site a été mis à jour. La page va se recharger automatiquement.';
+
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  if (!url || !key) return { error: 'Configuration Supabase manquante.' };
+
+  try {
+    const res = await fetch(`${url}/realtime/v1/api/broadcast`, {
+      method: 'POST',
+      headers: { apikey: key, Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ messages: [{ topic: 'site-control', event: 'force-reload', payload: { message: text, seconds: secs, at: Date.now() } }] }),
+    });
+    if (!res.ok) {
+      const body = await res.text().catch(() => '');
+      await auditLog(userId, 'force_reload', 'broadcast', '', 'Rechargement forcé (échec)', { status: res.status, body: body.slice(0, 200), seconds: secs });
+      return { error: `Échec de la diffusion (HTTP ${res.status}).` };
+    }
+  } catch {
+    return { error: 'Impossible de contacter le service temps réel.' };
+  }
+
+  await auditLog(userId, 'force_reload', 'broadcast', '', 'Rechargement forcé', { seconds: secs, message: text });
+  return { message: `Diffusion envoyée : les étudiants connectés rechargeront dans ${secs} s.` };
+}
+
 export async function adminPublishExam(examId: string, published: boolean): Promise<ActionResult> {
   const { userId, error } = await requireAdmin();
   if (error) return { error };
