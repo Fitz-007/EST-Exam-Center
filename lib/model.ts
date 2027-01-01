@@ -18,6 +18,23 @@ export type Attempt = {
 };
 export type Store = { attempts: Attempt[]; profile: import('./academics').AcademicProfile; days: string[]; theme?: 'light' | 'dark' };
 
+// Ordre d'affichage déterministe (identique côté serveur et client, donc sans
+// décalage d'hydratation) : il sert à brouiller les questions de remise en ordre
+// et d'association pour que la bonne réponse ne coïncide pas avec l'ordre affiché.
+function seedHash(s: string): number {
+  let n = 0x811c9dc5;
+  for (let i = 0; i < s.length; i++) { n ^= s.charCodeAt(i); n = Math.imul(n, 0x01000193); }
+  return n >>> 0;
+}
+function scramble<T>(list: T[], seed: string): T[] {
+  if (list.length < 2) return list.slice();
+  const out = list.map((v, i) => [v, i] as [T, number])
+    .sort((a, b) => seedHash(seed + '|' + String(a[0]) + '|' + a[1]) - seedHash(seed + '|' + String(b[0]) + '|' + b[1]))
+    .map(x => x[0]);
+  // Ne jamais laisser l'ordre d'origine (sinon une question « remettez dans l'ordre » reste déjà résolue).
+  return out.every((v, i) => v === list[i]) ? [...out.slice(1), out[0]] : out;
+}
+
 export function fieldsFor(q: Question): Field[] {
   const r = q.raw;
   if (q.type === 'fields') return (r.fields ?? []).flatMap((f: Raw) => f.t === 'group' ? (f.fields ?? []).map((child: Raw) => ({ ...child, label: (f.legend ?? '') + ' · ' + (child.label ?? '') })) : [f]).map((f: Raw) => ({
@@ -27,10 +44,20 @@ export function fieldsFor(q: Question): Field[] {
   if (q.type === 'dropdown') return (r.slots ?? []).map((s: Raw) => ({ label: s.label, kind: 'select', options: s.options, expected: s.answer }));
   if (q.type === 'drag') return (r.targets ?? []).map((s: Raw) => ({ label: s.label, kind: 'select', options: r.banks, expected: s.answer }));
   if (q.type === 'dnd') return (r.items ?? []).map((s: string, i: number) => ({ label: s, kind: 'select', options: r.cats, expected: q.answer[i] }));
-  if (q.type === 'drop') return (r.rows ?? []).map((s: string, i: number) => ({ label: s, kind: 'select', options: r.options, expected: q.answer[i] }));
-  if (q.type === 'order') return (r.rows ?? []).map((s: string, i: number) => ({
-    label: s, kind: 'select', options: Array.from({ length: r.rows.length }, (_, n) => String(n + 1)), expected: q.answer[i],
-  }));
+  if (q.type === 'drop') {
+    // Les propositions sont stockées au niveau de la question (q.options) ; on les brouille
+    // pour que la n-ième option ne soit plus la réponse de la n-ième ligne.
+    const pool = (q.options?.length ? q.options : r.options ?? []) as string[];
+    const opts = scramble(pool, 'drop:' + q.id);
+    return (r.rows ?? []).map((s: string, i: number) => ({ label: s, kind: 'select', options: opts, expected: q.answer[i] }));
+  }
+  if (q.type === 'order') {
+    // Les lignes sont présentées dans un ordre brouillé ; chaque ligne garde sa position correcte comme réponse attendue.
+    const rows = (r.rows ?? []) as string[];
+    const positions = Array.from({ length: rows.length }, (_, n) => String(n + 1));
+    const shown = scramble(rows.map((_, i) => i), 'order:' + q.id);
+    return shown.map(i => ({ label: rows[i], kind: 'select', options: positions, expected: String(i + 1) }));
+  }
   if (q.type === 'cells') {
     let i = 0;
     return (r.rows ?? []).flatMap((row: string[]) => row.filter(c => typeof c === 'string' && c.startsWith('=')).map(c => ({
@@ -65,6 +92,10 @@ export function answered(v: Value | undefined): boolean {
   return Array.isArray(v) ? v.length > 0 && v.every(x => x.trim() !== '') : typeof v === 'string' && v.trim() !== '';
 }
 export function expectedText(q: Question): string {
+  if (q.type === 'order') {
+    return fieldsFor(q).slice().sort((a, b) => Number(a.expected) - Number(b.expected))
+      .map(f => Number(f.expected) + '. ' + String(f.label ?? '')).join(' · ');
+  }
   if (q.type === 'fields' || ['dropdown', 'drag', 'dnd', 'drop', 'order', 'cells'].includes(q.type)) {
     return fieldsFor(q).map(f => (f.label ? f.label + ' : ' : '') + String(f.expected ?? '—')).join(' · ');
   }
