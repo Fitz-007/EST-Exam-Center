@@ -2,7 +2,12 @@
 
 import { useEffect, useRef, useState } from 'react';
 
-type Signal = { fired: boolean; id?: string; message?: string; seconds?: number; remaining?: number };
+type Signal = { fired: boolean; id?: string; message?: string; seconds?: number; remaining?: number; build?: string };
+
+// Identifiant du build chargé par cette page (inliné à la compilation).
+const OWN_BUILD = process.env.NEXT_PUBLIC_BUILD_ID || '';
+// Compte à rebours par défaut quand une nouvelle version est détectée automatiquement.
+const AUTO_RELOAD_SECONDS = 20;
 
 // Interroge /api/site-control régulièrement. Quand un administrateur déclenche un rechargement
 // (via la page « Rechargement live »), chaque étudiant connecté voit ce message + un compte à
@@ -42,6 +47,11 @@ export function SiteControl() {
         const res = await fetch('/api/site-control', { cache: 'no-store' });
         if (!res.ok || cancelled) return;
         const sig: Signal = await res.json();
+        // Nouvelle version déployée : le build en ligne diffère de celui chargé par la page → rechargement auto.
+        if (sig.build && OWN_BUILD && sig.build !== OWN_BUILD) {
+          trigger('Une nouvelle version du site est disponible.', AUTO_RELOAD_SECONDS);
+          return;
+        }
         if (!sig.fired || !sig.id) return;
         // Au premier passage, on mémorise le dernier signal sans déclencher (la page vient de charger).
         if (first || baseline.current === null) { baseline.current = sig.id; return; }

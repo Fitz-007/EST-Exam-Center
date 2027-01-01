@@ -11,6 +11,8 @@ const noStore = { 'Cache-Control': 'no-store, max-age=0' };
 // Les pages des étudiants l'interrogent périodiquement. Ne contient aucune donnée sensible :
 // seulement le message de l'admin, la durée et l'horodatage.
 export async function GET() {
+  // Identifiant du déploiement actuellement en ligne : sert à détecter une nouvelle version côté client.
+  const build = process.env.NEXT_PUBLIC_BUILD_ID || '';
   try {
     const service = await createServiceClient();
     const { data } = await service
@@ -21,7 +23,7 @@ export async function GET() {
       .limit(1)
       .maybeSingle();
 
-    if (!data?.created_at) return NextResponse.json({ fired: false }, { headers: noStore });
+    if (!data?.created_at) return NextResponse.json({ fired: false, build }, { headers: noStore });
 
     const meta = (data.metadata ?? {}) as { seconds?: number; message?: string };
     const seconds = Math.min(120, Math.max(1, Math.round(Number(meta.seconds)) || 20));
@@ -34,8 +36,9 @@ export async function GET() {
       message: meta.message || 'Le site a été mis à jour.',
       seconds,
       remaining,
+      build,
     }, { headers: noStore });
   } catch {
-    return NextResponse.json({ fired: false }, { headers: noStore });
+    return NextResponse.json({ fired: false, build }, { headers: noStore });
   }
 }
