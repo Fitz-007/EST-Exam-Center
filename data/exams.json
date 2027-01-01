@@ -1,0 +1,3992 @@
+[
+  {
+    "id": "gestion-projets-s3",
+    "year": 2,
+    "subject": "Gestion de projets",
+    "title": "Examen d'entraînement",
+    "source": "Pr. Hamzane Ibrahim, ESTS Safi",
+    "tags": [
+      "Exam",
+      "DS"
+    ],
+    "published": true,
+    "groups": [
+      {
+        "title": "Examen type"
+      },
+      {
+        "title": "P1 Ch1 : Concepts"
+      },
+      {
+        "title": "P1 Ch2 : Méthodes"
+      },
+      {
+        "title": "P2 Ch1 : Cahier des charges"
+      },
+      {
+        "title": "P2 Ch2 : Préparer le projet"
+      },
+      {
+        "title": "P3 : Agile Scrum"
+      }
+    ],
+    "questions": [
+      {
+        "id": 1,
+        "group": "Examen type",
+        "type": "multi",
+        "prompt": "Un projet c'est :",
+        "options": [
+          "Une activité qui se situe dans le triangle qualité coût délai",
+          "Penser avant d'exécuter",
+          "Une activité sans fin déterminée à l'avance",
+          "Un déroulement jalonné d'étapes"
+        ],
+        "answer": [
+          "Une activité qui se situe dans le triangle qualité coût délai",
+          "Un déroulement jalonné d'étapes"
+        ],
+        "why": "Le cours définit le projet par des délais fixés (un début et une fin), un coût et un budget, donc il vit dans le triangle qualité coût délai et se déroule par étapes.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 2,
+        "group": "Examen type",
+        "type": "single",
+        "prompt": "Quels sont les trois contraintes fondamentales d'un projet ?",
+        "options": [
+          "Les planifications structurelle, opérationnelle et budgétaire",
+          "Le personnel, la qualité et le coût",
+          "La direction, le leadership et le personnel",
+          "Le temps, le coût et la qualité"
+        ],
+        "answer": "Le temps, le coût et la qualité",
+        "why": "Le cours classe les contraintes en contraintes de délais, de coûts et de qualité.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 3,
+        "group": "Examen type",
+        "type": "multi",
+        "prompt": "Parmi les affirmations suivantes, donnez les deux qui se vérifient le plus souvent dans un projet :",
+        "options": [
+          "En début de projet, on connaît assez bien les besoins du client pour prendre les bonnes décisions",
+          "En début de projet on peut tout décider mais on ne connaît pas grand chose du projet",
+          "En début de projet, on connaît le montant qui sera dépensé mais l'argent n'est pas encore disponible",
+          "En fin de projet on connaît tout du projet, mais on n'a plus le pouvoir de décision"
+        ],
+        "answer": [
+          "En début de projet on peut tout décider mais on ne connaît pas grand chose du projet",
+          "En fin de projet on connaît tout du projet, mais on n'a plus le pouvoir de décision"
+        ],
+        "why": "Au début on peut tout décider mais on sait peu de choses. À la fin c'est l'inverse.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 4,
+        "group": "Examen type",
+        "type": "single",
+        "prompt": "Parmi les qualificatifs suivants, cochez celui qui est incompatible avec la notion de projet :",
+        "options": [
+          "Permanent",
+          "Novateur",
+          "Complexe",
+          "Évolutif"
+        ],
+        "answer": "Permanent",
+        "why": "Un projet a une limite dans le temps : un début et une fin. Il ne peut donc pas être permanent.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 5,
+        "group": "Examen type",
+        "type": "single",
+        "prompt": "La gestion de projet est une fonction qui exige en premier lieu des connaissances :",
+        "options": [
+          "Techniques",
+          "Administratives"
+        ],
+        "answer": "Administratives",
+        "why": "La gestion de projet est d'abord une fonction d'organisation.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 6,
+        "group": "Examen type",
+        "type": "single",
+        "prompt": "Parmi les qualificatifs suivants, quel est celui qui ne correspond pas à un profil de chef de projet ?",
+        "options": [
+          "Généraliste",
+          "Autoritaire",
+          "Négociateur"
+        ],
+        "answer": "Autoritaire",
+        "why": "Un profil autoritaire va contre la communication et la confiance au sein de l'équipe.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 7,
+        "group": "Examen type",
+        "type": "single",
+        "prompt": "Pour être chef de projet, il suffit de :",
+        "options": [
+          "Savoir se faire remarquer",
+          "Être bien perçu par la direction",
+          "Avoir des compétences techniques",
+          "Savoir organiser et mobiliser"
+        ],
+        "answer": "Savoir organiser et mobiliser",
+        "why": "Le rôle du chef de projet est d'organiser le déroulement du projet et de mobiliser les ressources.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 8,
+        "group": "Examen type",
+        "type": "single",
+        "prompt": "Le chef de projet tire sa légitimité de :",
+        "options": [
+          "Son pouvoir d'influence",
+          "Son statut",
+          "Sa position hiérarchique",
+          "Son autorité"
+        ],
+        "answer": "Son pouvoir d'influence",
+        "why": "Sa légitimité vient de sa capacité à influencer et à faire adhérer.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 9,
+        "group": "Examen type",
+        "type": "vf",
+        "prompt": "Le chef de projet doit être un supérieur hiérarchique.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Faux",
+        "why": "Faux. Il coordonne des personnes qui peuvent venir de services différents.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 10,
+        "group": "Examen type",
+        "type": "single",
+        "prompt": "Quel est l'atout qui ne caractérise pas le chef de projet ?",
+        "options": [
+          "Savoir déléguer",
+          "Être expert",
+          "Savoir communiquer",
+          "Savoir négocier"
+        ],
+        "answer": "Être expert",
+        "why": "L'expertise pointue est apportée par l'équipe et les experts impliqués.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 11,
+        "group": "P1 Ch1 : Concepts",
+        "type": "single",
+        "prompt": "Selon la définition du petit Larousse citée dans le cours, un projet est :",
+        "options": [
+          "Un effort ponctuel et coordonné pour atteindre un objectif unique, incluant une dose d'incertitude",
+          "Une activité répétitive réalisée chaque jour",
+          "Une organisation permanente de l'entreprise",
+          "Un ensemble de tâches sans objectif précis"
+        ],
+        "answer": "Un effort ponctuel et coordonné pour atteindre un objectif unique, incluant une dose d'incertitude",
+        "why": "Effort ponctuel et coordonné, objectif unique, dose d'incertitude.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 12,
+        "group": "P1 Ch1 : Concepts",
+        "type": "vf",
+        "prompt": "Un projet répond à un besoin défini dans des délais fixés, avec un début et une fin.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Vrai",
+        "why": "Vrai. C'est l'ensemble des actions à entreprendre afin de répondre à un besoin défini dans des délais fixés.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 13,
+        "group": "P1 Ch1 : Concepts",
+        "type": "multi",
+        "prompt": "Parmi les ressources suivantes, cochez celles que la gestion de projet mobilise selon le cours :",
+        "options": [
+          "Humaines",
+          "Informationnelles",
+          "Financières",
+          "Émotionnelles"
+        ],
+        "answer": [
+          "Humaines",
+          "Informationnelles",
+          "Financières"
+        ],
+        "why": "Le cours cite les ressources humaines, matérielles, informationnelles et financières.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 14,
+        "group": "P1 Ch1 : Concepts",
+        "type": "single",
+        "prompt": "Le « livrable » est :",
+        "options": [
+          "Le résultat tangible, mesurable, attendu par le client final",
+          "La liste des parties prenantes",
+          "Le budget prévisionnel uniquement",
+          "Le contrat signé avec le fournisseur"
+        ],
+        "answer": "Le résultat tangible, mesurable, attendu par le client final",
+        "why": "Résultat tangible d'une production réelle, appréhendable et mesurable.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 15,
+        "group": "P1 Ch1 : Concepts",
+        "type": "vf",
+        "prompt": "Les réalisations intermédiaires comme les documents de travail ou les budgets sont aussi des livrables.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Vrai",
+        "why": "Vrai. La notion de livrable ne se limite pas à l'aboutissement du projet.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 16,
+        "group": "P1 Ch1 : Concepts",
+        "type": "vf",
+        "prompt": "Un projet ne peut avoir qu'un seul livrable.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Faux",
+        "why": "Faux. Le cours dit qu'un projet peut avoir plusieurs livrables.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 17,
+        "group": "P1 Ch1 : Concepts",
+        "type": "single",
+        "prompt": "Une charte de projet est :",
+        "options": [
+          "Un document formel, généralement court, qui décrit le projet dans son intégralité",
+          "Le contrat de travail du chef de projet",
+          "Le diagramme de Gantt du projet",
+          "La liste des risques financiers"
+        ],
+        "answer": "Un document formel, généralement court, qui décrit le projet dans son intégralité",
+        "why": "Elle décrit le projet en entier : objectifs, manière dont il sera réalisé et parties prenantes.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 18,
+        "group": "P1 Ch1 : Concepts",
+        "type": "multi",
+        "prompt": "Parmi les parties prenantes suivantes, lesquelles sont des acteurs externes ?",
+        "options": [
+          "Les clients",
+          "Les fournisseurs",
+          "L'équipe projet",
+          "Les investisseurs et partenaires financiers"
+        ],
+        "answer": [
+          "Les clients",
+          "Les fournisseurs",
+          "Les investisseurs et partenaires financiers"
+        ],
+        "why": "L'équipe projet est interne.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 19,
+        "group": "P1 Ch1 : Concepts",
+        "type": "multi",
+        "prompt": "Parmi les parties prenantes suivantes, lesquelles sont des acteurs internes ?",
+        "options": [
+          "Le commanditaire",
+          "Le sponsor du projet",
+          "Les actionnaires",
+          "Les organismes privés (associations, ONG)"
+        ],
+        "answer": [
+          "Le commanditaire",
+          "Le sponsor du projet",
+          "Les actionnaires"
+        ],
+        "why": "Les ONG sont externes.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 20,
+        "group": "P1 Ch1 : Concepts",
+        "type": "single",
+        "prompt": "Le commanditaire (demandeur ou client interne) est :",
+        "options": [
+          "Le premier concerné par le projet",
+          "Un fournisseur de matière",
+          "Un représentant du personnel",
+          "Le Scrum Master"
+        ],
+        "answer": "Le premier concerné par le projet",
+        "why": "Le cours le présente comme le premier concerné par le projet.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 21,
+        "group": "P1 Ch1 : Concepts",
+        "type": "single",
+        "prompt": "Le sponsor du projet est :",
+        "options": [
+          "Le parrain du projet",
+          "Le responsable de la comptabilité",
+          "L'utilisateur final",
+          "Un organisme public"
+        ],
+        "answer": "Le parrain du projet",
+        "why": "Le sponsor est le parrain du projet.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 22,
+        "group": "P1 Ch1 : Concepts",
+        "type": "single",
+        "prompt": "Quelle partie prenante représente le pouvoir décisionnel et de contrôle ultime ?",
+        "options": [
+          "La direction",
+          "L'équipe projet",
+          "Les utilisateurs",
+          "Les syndicats"
+        ],
+        "answer": "La direction",
+        "why": "La direction représente le pouvoir décisionnel et de contrôle ultime.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 23,
+        "group": "P1 Ch1 : Concepts",
+        "type": "single",
+        "prompt": "Pourquoi les utilisateurs finaux tiennent une place centrale dans le projet ?",
+        "options": [
+          "Ils utiliseront directement le service ou le produit issu du projet",
+          "Ils financent le projet",
+          "Ils rédigent la charte de projet",
+          "Ils fixent les pénalités de retard"
+        ],
+        "answer": "Ils utiliseront directement le service ou le produit issu du projet",
+        "why": "Ils utiliseront directement le service ou le produit issu du projet.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 24,
+        "group": "P1 Ch1 : Concepts",
+        "type": "single",
+        "prompt": "Dans la matrice RACI, la lettre A (Accountable) désigne :",
+        "options": [
+          "Celui qui approuve la tâche et en a l'autorité",
+          "Celui qui réalise la tâche",
+          "Celui qui est consulté pendant la tâche",
+          "Celui qui est informé quand la tâche est finie"
+        ],
+        "answer": "Celui qui approuve la tâche et en a l'autorité",
+        "why": "Accountable l'approuve (il a l'autorité).",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 25,
+        "group": "P1 Ch1 : Concepts",
+        "type": "multi",
+        "prompt": "Le chef de projet informatique (CPI) peut aussi être appelé :",
+        "options": [
+          "Chef de projet intégrateur",
+          "Product Owner",
+          "Project manager",
+          "Responsable de domaine"
+        ],
+        "answer": [
+          "Chef de projet intégrateur",
+          "Project manager",
+          "Responsable de domaine"
+        ],
+        "why": "Le cours cite : chef de projet intégrateur, Project manager ou responsable de domaine.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 26,
+        "group": "P1 Ch1 : Concepts",
+        "type": "single",
+        "prompt": "Le CPI doit posséder des compétences :",
+        "options": [
+          "Techniques et managériales à la fois",
+          "Uniquement techniques",
+          "Uniquement commerciales",
+          "Uniquement juridiques"
+        ],
+        "answer": "Techniques et managériales à la fois",
+        "why": "Des compétences techniques et managériales à la fois.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 27,
+        "group": "P1 Ch1 : Concepts",
+        "type": "single",
+        "prompt": "Le rôle principal du CPI est de :",
+        "options": [
+          "Concevoir et intégrer un logiciel ou une solution informatique spécifique",
+          "Vendre le produit fini",
+          "Gérer la paie des salariés",
+          "Représenter les actionnaires"
+        ],
+        "answer": "Concevoir et intégrer un logiciel ou une solution informatique spécifique",
+        "why": "Ses tâches couvrent toutes les étapes, du brief client jusqu'à la réception.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 28,
+        "group": "P1 Ch1 : Concepts",
+        "type": "single",
+        "prompt": "Le « brief client » est aussi appelé :",
+        "options": [
+          "Cahier des charges",
+          "Sprint backlog",
+          "Charte graphique",
+          "Note de frais"
+        ],
+        "answer": "Cahier des charges",
+        "why": "Le brief client, aussi appelé cahier des charges.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 29,
+        "group": "P1 Ch1 : Concepts",
+        "type": "single",
+        "prompt": "La matrice RACI sert à :",
+        "options": [
+          "Décrire la participation des divers rôles aux tâches ou livrables du projet",
+          "Calculer le chemin critique",
+          "Estimer le coût global",
+          "Gérer les versions du code"
+        ],
+        "answer": "Décrire la participation des divers rôles aux tâches ou livrables du projet",
+        "why": "Elle clarifie les rôles et donne à chaque membre un niveau de responsabilité.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 30,
+        "group": "P1 Ch1 : Concepts",
+        "type": "single",
+        "prompt": "Que signifient les lettres RACI ?",
+        "options": [
+          "Responsible, Accountable, Consulted, Informed",
+          "Resource, Action, Cost, Impact",
+          "Risk, Analysis, Control, Improvement",
+          "Review, Approve, Check, Inform"
+        ],
+        "answer": "Responsible, Accountable, Consulted, Informed",
+        "why": "Les 4 responsabilités du RACI.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 31,
+        "group": "P1 Ch1 : Concepts",
+        "type": "multi",
+        "prompt": "Un projet se caractérise par :",
+        "options": [
+          "Des objectifs clairement définis",
+          "Une limite dans le temps",
+          "Des activités qui transforment des ressources en résultats",
+          "L'absence de budget"
+        ],
+        "answer": [
+          "Des objectifs clairement définis",
+          "Une limite dans le temps",
+          "Des activités qui transforment des ressources en résultats"
+        ],
+        "why": "Un projet a un coût et un budget.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 32,
+        "group": "P1 Ch1 : Concepts",
+        "type": "single",
+        "prompt": "Lorsqu'on passe par la même série d'activités à chaque fois, on parle :",
+        "options": [
+          "D'un processus",
+          "D'un livrable",
+          "D'un jalon",
+          "D'un sprint"
+        ],
+        "answer": "D'un processus",
+        "why": "La même série d'activités répétée est un processus.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 33,
+        "group": "P1 Ch1 : Concepts",
+        "type": "multi",
+        "prompt": "Les contraintes de projet sont les limites générales, notamment :",
+        "options": [
+          "Les délais",
+          "Les coûts",
+          "Les risques",
+          "La hiérarchie"
+        ],
+        "answer": [
+          "Les délais",
+          "Les coûts",
+          "Les risques"
+        ],
+        "why": "Les limites générales : délais, coûts et risques.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 34,
+        "group": "P1 Ch1 : Concepts",
+        "type": "multi",
+        "prompt": "Cochez les exemples de contrainte externe absolue :",
+        "options": [
+          "Un salon ou une manifestation sportive à une date donnée",
+          "Le passage à l'an 2000",
+          "Une clôture de compte",
+          "Une préférence personnelle du chef de projet"
+        ],
+        "answer": [
+          "Un salon ou une manifestation sportive à une date donnée",
+          "Le passage à l'an 2000",
+          "Une clôture de compte"
+        ],
+        "why": "Ce sont des contraintes externes qui s'imposent à tous.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 35,
+        "group": "P1 Ch1 : Concepts",
+        "type": "single",
+        "prompt": "Si une contrainte externe absolue n'est pas respectée :",
+        "options": [
+          "Le projet n'a plus de sens",
+          "On paie simplement une pénalité",
+          "Cela n'a aucune conséquence",
+          "On décale la date sans problème"
+        ],
+        "answer": "Le projet n'a plus de sens",
+        "why": "Si elle n'est pas respectée, le projet n'a plus de sens.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 36,
+        "group": "P1 Ch1 : Concepts",
+        "type": "single",
+        "prompt": "La contrainte externe « fixe » due aux clients :",
+        "options": [
+          "Est souvent contractuelle et assortie d'une pénalité de retard",
+          "Est plus forte que la contrainte externe absolue",
+          "N'existe que dans les projets internes",
+          "Ne concerne que la qualité"
+        ],
+        "answer": "Est souvent contractuelle et assortie d'une pénalité de retard",
+        "why": "Elle est souvent contractuelle, assortie d'une pénalité de retard.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 37,
+        "group": "P1 Ch1 : Concepts",
+        "type": "single",
+        "prompt": "La contrainte de rentabilité correspond à :",
+        "options": [
+          "La marge entre les rapports du projet et les coûts engagés",
+          "Le nombre de membres de l'équipe",
+          "La durée du chemin critique",
+          "Le nombre de livrables"
+        ],
+        "answer": "La marge entre les rapports du projet et les coûts engagés",
+        "why": "Marge entre les rapports du projet et les coûts engagés.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 38,
+        "group": "P1 Ch1 : Concepts",
+        "type": "multi",
+        "prompt": "Parmi les éléments suivants, lesquels relèvent des contraintes de qualité ?",
+        "options": [
+          "Des impératifs légaux, de santé ou de sécurité publique",
+          "La certification de l'entreprise dans un système d'assurance qualité",
+          "Des engagements contractuels de nature commerciale",
+          "Le budget pour réaliser le projet"
+        ],
+        "answer": [
+          "Des impératifs légaux, de santé ou de sécurité publique",
+          "La certification de l'entreprise dans un système d'assurance qualité",
+          "Des engagements contractuels de nature commerciale"
+        ],
+        "why": "Le budget est une contrainte de coûts.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 39,
+        "group": "P1 Ch2 : Méthodes",
+        "type": "single",
+        "prompt": "Les méthodes prévisibles reposent sur :",
+        "options": [
+          "Une organisation stricte du travail par étapes, sans aucune rétroactivité",
+          "Des itérations courtes avec le client",
+          "Des équipes auto-organisées",
+          "Des réunions quotidiennes debout"
+        ],
+        "answer": "Une organisation stricte du travail par étapes, sans aucune rétroactivité",
+        "why": "Organisation stricte et fonctionnement par étapes.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 40,
+        "group": "P1 Ch2 : Méthodes",
+        "type": "multi",
+        "prompt": "Le Lean Development se différencie de Kanban par deux objectifs :",
+        "options": [
+          "Améliorer les apprentissages des participants",
+          "Éviter le gaspillage de ressources",
+          "Supprimer toute documentation",
+          "Remplacer le client par le Product Owner"
+        ],
+        "answer": [
+          "Améliorer les apprentissages des participants",
+          "Éviter le gaspillage de ressources"
+        ],
+        "why": "Améliorer les apprentissages et éviter le gaspillage.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 41,
+        "group": "P1 Ch2 : Méthodes",
+        "type": "multi",
+        "prompt": "Les trois méthodologies prévisibles présentées dans le cours sont :",
+        "options": [
+          "Le modèle en cascade",
+          "Le cycle en V",
+          "Le cycle en Y",
+          "Scrum"
+        ],
+        "answer": [
+          "Le modèle en cascade",
+          "Le cycle en V",
+          "Le cycle en Y"
+        ],
+        "why": "Scrum est une méthode agile.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 42,
+        "group": "P1 Ch2 : Méthodes",
+        "type": "single",
+        "prompt": "Le modèle en cascade (Waterfall) est :",
+        "options": [
+          "Une approche linéaire et séquentielle des phases du projet",
+          "Une approche itérative et incrémentale",
+          "Une méthode basée sur des sprints",
+          "Un tableau à colonnes"
+        ],
+        "answer": "Une approche linéaire et séquentielle des phases du projet",
+        "why": "Approche linéaire et séquentielle.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 43,
+        "group": "P1 Ch2 : Méthodes",
+        "type": "single",
+        "prompt": "Combien d'étapes prédéfinies compte la méthode Waterfall ?",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "answer": "6",
+        "why": "6 étapes.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 44,
+        "group": "P1 Ch2 : Méthodes",
+        "type": "single",
+        "prompt": "Le principal reproche fait à la méthode en cascade réside dans :",
+        "options": [
+          "Son manque de souplesse",
+          "Son coût trop faible",
+          "Son planning trop flou",
+          "Ses réunions quotidiennes"
+        ],
+        "answer": "Son manque de souplesse",
+        "why": "Principal reproche : manque de souplesse.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 45,
+        "group": "P1 Ch2 : Méthodes",
+        "type": "multi",
+        "prompt": "Parmi les inconvénients de la méthode en cascade :",
+        "options": [
+          "L'utilisateur final n'est intégré qu'après la programmation",
+          "Les erreurs sont parfois détectées uniquement à la fin",
+          "Faible marge pour les ajustements en cas d'exigences modifiées",
+          "Trop de réunions quotidiennes"
+        ],
+        "answer": [
+          "L'utilisateur final n'est intégré qu'après la programmation",
+          "Les erreurs sont parfois détectées uniquement à la fin",
+          "Faible marge pour les ajustements en cas d'exigences modifiées"
+        ],
+        "why": "Les projets complexes se divisent rarement en phases clairement définies.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 46,
+        "group": "P1 Ch2 : Méthodes",
+        "type": "vf",
+        "prompt": "Dans le modèle en cascade, il est possible de revenir en arrière à tout moment.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Faux",
+        "why": "Faux. La fin d'une phase mène au démarrage de la suivante, sans retour.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 47,
+        "group": "P1 Ch2 : Méthodes",
+        "type": "multi",
+        "prompt": "Un processus UP (Processus Unifié) est :",
+        "options": [
+          "Itératif et incrémental",
+          "Centré sur l'architecture",
+          "Piloté par les risques",
+          "Sans aucune documentation"
+        ],
+        "answer": [
+          "Itératif et incrémental",
+          "Centré sur l'architecture",
+          "Piloté par les risques"
+        ],
+        "why": "UP : itératif, centré sur l'architecture, piloté par les risques.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 48,
+        "group": "P1 Ch2 : Méthodes",
+        "type": "single",
+        "prompt": "2TUP signifie :",
+        "options": [
+          "2 Track Unified Process",
+          "Two Teams Unified Planning",
+          "Total Time Unified Process",
+          "Test Track Unified Project"
+        ],
+        "answer": "2 Track Unified Process",
+        "why": "2TUP : 2 Track Unified Process, cycle en Y.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 49,
+        "group": "P1 Ch2 : Méthodes",
+        "type": "single",
+        "prompt": "Dans le cycle en Y, le système d'information est décomposé suivant :",
+        "options": [
+          "Un axe fonctionnel et un axe technique",
+          "Un axe financier et un axe humain",
+          "Un axe client et un axe fournisseur",
+          "Trois axes indépendants"
+        ],
+        "answer": "Un axe fonctionnel et un axe technique",
+        "why": "Un axe fonctionnel et un axe technique.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 50,
+        "group": "P1 Ch2 : Méthodes",
+        "type": "single",
+        "prompt": "La principale critique faite au Processus Unifié est :",
+        "options": [
+          "Sa lourdeur, qui demande une qualification élevée de l'équipe",
+          "Son absence de phases",
+          "Son manque d'architecture",
+          "Son refus d'UML"
+        ],
+        "answer": "Sa lourdeur, qui demande une qualification élevée de l'équipe",
+        "why": "Sa lourdeur demande une qualification élevée.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 51,
+        "group": "P1 Ch2 : Méthodes",
+        "type": "single",
+        "prompt": "Le cycle en V a été développé dans les années :",
+        "options": [
+          "1970",
+          "1980",
+          "1990",
+          "2000"
+        ],
+        "answer": "1980",
+        "why": "Développé dans les années 1980.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 52,
+        "group": "P1 Ch2 : Méthodes",
+        "type": "vf",
+        "prompt": "Le cycle en V associe à chaque phase de réalisation une phase de validation.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Vrai",
+        "why": "Vrai. Phase descendante suivie d'une phase ascendante.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 53,
+        "group": "P1 Ch2 : Méthodes",
+        "type": "single",
+        "prompt": "Le principal avantage du cycle en V est :",
+        "options": [
+          "Il évite de revenir en arrière incessamment pour redéfinir les spécifications",
+          "Il s'adapte facilement aux changements",
+          "Il supprime la documentation",
+          "Il livre le produit chaque semaine"
+        ],
+        "answer": "Il évite de revenir en arrière incessamment pour redéfinir les spécifications",
+        "why": "Comme un cliquet : une étape validée, on avance.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 54,
+        "group": "P1 Ch2 : Méthodes",
+        "type": "vf",
+        "prompt": "Le cycle en V est plus adapté aux structures multi sites car il ne demande pas de réunions quotidiennes.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Vrai",
+        "why": "Vrai. Seulement des réunions de pilotage.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 55,
+        "group": "P1 Ch2 : Méthodes",
+        "type": "single",
+        "prompt": "L'inconvénient principal du cycle en V se résume en deux mots :",
+        "options": [
+          "L'effet tunnel",
+          "Le micro management",
+          "La dérive des objectifs",
+          "Le chemin critique"
+        ],
+        "answer": "L'effet tunnel",
+        "why": "L'effet tunnel.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 56,
+        "group": "P1 Ch2 : Méthodes",
+        "type": "single",
+        "prompt": "Le principe des méthodes agiles est de découper le projet en :",
+        "options": [
+          "Sous-parties autonomes (itérations)",
+          "Une seule phase de réalisation",
+          "Phases séquentielles sans retour",
+          "Deux axes fonctionnel et technique"
+        ],
+        "answer": "Sous-parties autonomes (itérations)",
+        "why": "Découpage en sous-projets autonomes.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 57,
+        "group": "P1 Ch2 : Méthodes",
+        "type": "single",
+        "prompt": "Le cycle en V se focalise sur ............ tandis que les méthodes agiles privilégient ............ :",
+        "options": [
+          "Le processus / le produit",
+          "Le produit / le processus",
+          "Le client / le contrat",
+          "Le budget / le délai"
+        ],
+        "answer": "Le processus / le produit",
+        "why": "V = processus, agile = produit.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 58,
+        "group": "P1 Ch2 : Méthodes",
+        "type": "single",
+        "prompt": "L'approche Kanban :",
+        "options": [
+          "Vient du mot japonais pour « panneau » et des procédures de production de Toyota",
+          "Vient du rugby et signifie « mêlée »",
+          "A été inventée en 2001 avec le Manifeste Agile",
+          "Est un cycle en Y"
+        ],
+        "answer": "Vient du mot japonais pour « panneau » et des procédures de production de Toyota",
+        "why": "Kanban croise des tâches avec leurs états d'avancement.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 59,
+        "group": "P2 Ch1 : Cahier des charges",
+        "type": "single",
+        "prompt": "Idéalement, tout projet commence avec :",
+        "options": [
+          "L'expression d'un ou de plusieurs besoins",
+          "La signature du budget",
+          "Le diagramme de Gantt",
+          "Le recrutement de l'équipe"
+        ],
+        "answer": "L'expression d'un ou de plusieurs besoins",
+        "why": "Les besoins seront formulés en objectifs.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 60,
+        "group": "P2 Ch1 : Cahier des charges",
+        "type": "single",
+        "prompt": "Le premier travail du chef de projet face au besoin est de :",
+        "options": [
+          "L'analyser, le compléter si nécessaire et le reformuler en objectifs et livrables",
+          "Lancer directement le développement",
+          "Fixer les pénalités de retard",
+          "Choisir le langage de programmation"
+        ],
+        "answer": "L'analyser, le compléter si nécessaire et le reformuler en objectifs et livrables",
+        "why": "Analyser, compléter et reformuler sous forme d'objectifs et de livrables.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 61,
+        "group": "P2 Ch1 : Cahier des charges",
+        "type": "single",
+        "prompt": "La première différenciation à faire selon qui exprime le besoin est celle entre :",
+        "options": [
+          "Projets internes et externes",
+          "Projets courts et longs",
+          "Projets publics et privés",
+          "Projets agiles et en V"
+        ],
+        "answer": "Projets internes et externes",
+        "why": "Projets internes et externes.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 62,
+        "group": "P2 Ch1 : Cahier des charges",
+        "type": "multi",
+        "prompt": "Lors des échanges exploratoires avec le client, il faut porter attention à :",
+        "options": [
+          "Les besoins explicites",
+          "Les besoins implicites",
+          "Les livrables potentiels",
+          "Le salaire de chaque développeur"
+        ],
+        "answer": [
+          "Les besoins explicites",
+          "Les besoins implicites",
+          "Les livrables potentiels"
+        ],
+        "why": "Besoins explicites, implicites et livrables potentiels.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 63,
+        "group": "P2 Ch1 : Cahier des charges",
+        "type": "single",
+        "prompt": "Un besoin explicite est un besoin :",
+        "options": [
+          "Exprimé clairement, sans ambiguïté, et sur lequel il y a un consensus",
+          "Que le client n'a pas exprimé",
+          "Hors du périmètre du projet",
+          "Lié uniquement au budget"
+        ],
+        "answer": "Exprimé clairement, sans ambiguïté, et sur lequel il y a un consensus",
+        "why": "Exprimé clairement, sans ambiguïté.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 64,
+        "group": "P2 Ch1 : Cahier des charges",
+        "type": "single",
+        "prompt": "Exemple de l'hôtel Paradis : la clientèle est surtout étrangère, donc le site doit être multilingue. Ce besoin est :",
+        "options": [
+          "Explicite",
+          "Implicite",
+          "Hors périmètre",
+          "Un risque juridique"
+        ],
+        "answer": "Implicite",
+        "why": "C'est un besoin implicite.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 65,
+        "group": "P2 Ch1 : Cahier des charges",
+        "type": "multi",
+        "prompt": "Face à une mauvaise communication dans l'équipe, le cours propose :",
+        "options": [
+          "Des réunions de suivi",
+          "Des logiciels de gestion de projet collaboratifs",
+          "Un climat de confiance et l'écoute de l'équipe",
+          "Limiter les échanges pour gagner du temps"
+        ],
+        "answer": [
+          "Des réunions de suivi",
+          "Des logiciels de gestion de projet collaboratifs",
+          "Un climat de confiance et l'écoute de l'équipe"
+        ],
+        "why": "Dialogue constant et constructif.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 66,
+        "group": "P2 Ch1 : Cahier des charges",
+        "type": "single",
+        "prompt": "Le contexte d'un projet correspond à :",
+        "options": [
+          "L'ensemble des informations qui caractérisent le projet et lui donnent de la profondeur",
+          "La liste des tâches critiques",
+          "Le budget détaillé",
+          "La liste des développeurs"
+        ],
+        "answer": "L'ensemble des informations qui caractérisent le projet et lui donnent de la profondeur",
+        "why": "Histoire, origine, contexte réglementaire, culturel, économique.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 67,
+        "group": "P2 Ch1 : Cahier des charges",
+        "type": "single",
+        "prompt": "Les éléments du contexte doivent être notifiés dans :",
+        "options": [
+          "La note de cadrage",
+          "Le burndown chart",
+          "Le sprint backlog",
+          "La feuille de temps"
+        ],
+        "answer": "La note de cadrage",
+        "why": "La note de cadrage est le document de référence.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 68,
+        "group": "P2 Ch1 : Cahier des charges",
+        "type": "multi",
+        "prompt": "Le périmètre (scope) du projet permet de :",
+        "options": [
+          "Limiter les dérives des objectifs",
+          "Cadrer le projet",
+          "Visualiser ce qui doit être réalisé",
+          "Supprimer tous les risques"
+        ],
+        "answer": [
+          "Limiter les dérives des objectifs",
+          "Cadrer le projet",
+          "Visualiser ce qui doit être réalisé"
+        ],
+        "why": "Il ne supprime pas les risques.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 69,
+        "group": "P2 Ch1 : Cahier des charges",
+        "type": "single",
+        "prompt": "Le « triangle d'or » de la gestion de projet est formé par :",
+        "options": [
+          "Le périmètre, les coûts et les délais",
+          "Le client, le fournisseur et l'équipe",
+          "Le Scrum Master, le Product Owner et l'équipe",
+          "Les risques, la qualité et la communication"
+        ],
+        "answer": "Le périmètre, les coûts et les délais",
+        "why": "Périmètre, coûts et délais.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 70,
+        "group": "P2 Ch1 : Cahier des charges",
+        "type": "vf",
+        "prompt": "C'est sur la base du périmètre que l'on estime la charge de travail, puis le planning et le budget.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Vrai",
+        "why": "Vrai, phrase du cours.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 71,
+        "group": "P2 Ch1 : Cahier des charges",
+        "type": "single",
+        "prompt": "L'exemple de l'épicerie illustre :",
+        "options": [
+          "La dérive des objectifs",
+          "L'effet tunnel",
+          "Le chemin critique",
+          "L'estimation paramétrique"
+        ],
+        "answer": "La dérive des objectifs",
+        "why": "La dérive des objectifs.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 72,
+        "group": "P2 Ch1 : Cahier des charges",
+        "type": "single",
+        "prompt": "« Retards des sous-traitants, mauvaise estimation des délais » sont des risques :",
+        "options": [
+          "Temporels",
+          "Humains",
+          "Techniques",
+          "Environnementaux"
+        ],
+        "answer": "Temporels",
+        "why": "Risques temporels.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 73,
+        "group": "P2 Ch1 : Cahier des charges",
+        "type": "single",
+        "prompt": "« La faillite d'un fournisseur » est classée parmi les risques :",
+        "options": [
+          "Juridiques",
+          "Financiers",
+          "Humains",
+          "Techniques"
+        ],
+        "answer": "Juridiques",
+        "why": "Risques juridiques.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 74,
+        "group": "P2 Ch1 : Cahier des charges",
+        "type": "single",
+        "prompt": "« Manque de compétences, absentéisme, démission, conflits » sont des risques :",
+        "options": [
+          "Humains",
+          "Organisationnels",
+          "Temporels",
+          "Financiers"
+        ],
+        "answer": "Humains",
+        "why": "Risques humains.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 75,
+        "group": "P2 Ch1 : Cahier des charges",
+        "type": "single",
+        "prompt": "Quand le chef de projet pilote sans visibilité, la solution proposée est :",
+        "options": [
+          "Le diagramme de Gantt",
+          "Le recrutement",
+          "La matrice SWOT",
+          "La suppression du planning"
+        ],
+        "answer": "Le diagramme de Gantt",
+        "why": "Le Gantt permet de visualiser toutes les tâches planifiées.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 76,
+        "group": "P2 Ch1 : Cahier des charges",
+        "type": "single",
+        "prompt": "Pour connaître la disponibilité des membres et mieux répartir la charge, le cours recommande :",
+        "options": [
+          "Les feuilles de temps",
+          "Le cycle en V",
+          "La charte graphique",
+          "Le product backlog"
+        ],
+        "answer": "Les feuilles de temps",
+        "why": "Les feuilles de temps.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 77,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "single",
+        "prompt": "La répartition de l'ensemble des fonctionnalités en tâches est :",
+        "options": [
+          "Une décomposition hiérarchique des travaux nécessaires pour réaliser les objectifs",
+          "Une liste de risques",
+          "Un calcul de rentabilité",
+          "Un réseau PERT"
+        ],
+        "answer": "Une décomposition hiérarchique des travaux nécessaires pour réaliser les objectifs",
+        "why": "Elle sert de référence pour planifier les activités.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 78,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "single",
+        "prompt": "L'approche qui part du résultat global et décompose le projet est :",
+        "options": [
+          "L'approche descendante",
+          "L'approche ascendante",
+          "L'approche combinée",
+          "L'approche paramétrique"
+        ],
+        "answer": "L'approche descendante",
+        "why": "L'approche descendante convient quand on connaît le contenu du projet.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 79,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "single",
+        "prompt": "L'approche pertinente lorsqu'un projet nous amène à découvrir de nouveaux domaines est :",
+        "options": [
+          "L'approche ascendante",
+          "L'approche descendante",
+          "L'approche analogique",
+          "Le cycle en V"
+        ],
+        "answer": "L'approche ascendante",
+        "why": "On note d'abord toutes les tâches, on les regroupe.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 80,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "multi",
+        "prompt": "Parmi ces caractéristiques d'une tâche, lesquelles sont intrinsèques ?",
+        "options": [
+          "Libellé de la tâche",
+          "Données d'entrée",
+          "Charge de travail",
+          "Date de début programmée"
+        ],
+        "answer": [
+          "Libellé de la tâche",
+          "Données d'entrée",
+          "Charge de travail"
+        ],
+        "why": "La date de début est extrinsèque.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 81,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "multi",
+        "prompt": "Parmi ces caractéristiques d'une tâche, lesquelles sont extrinsèques ?",
+        "options": [
+          "Ressources matérielles",
+          "Synchronisation (prédécesseur, suivant)",
+          "Date de fin programmée",
+          "Compétences nécessaires"
+        ],
+        "answer": [
+          "Ressources matérielles",
+          "Synchronisation (prédécesseur, suivant)",
+          "Date de fin programmée"
+        ],
+        "why": "Les compétences nécessaires sont intrinsèques.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 82,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "single",
+        "prompt": "L'estimation basée sur les données historiques est :",
+        "options": [
+          "Rapide mais pas extrêmement précise",
+          "Très précise mais lente",
+          "Applicable uniquement aux tâches répétitives",
+          "Interdite en gestion de projet"
+        ],
+        "answer": "Rapide mais pas extrêmement précise",
+        "why": "Rapide mais pas extrêmement précise.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 83,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "single",
+        "prompt": "« S'il faut une heure pour creuser un trou, dix trous prennent dix heures. » C'est l'estimation :",
+        "options": [
+          "Paramétrique",
+          "Analogue",
+          "Analytique",
+          "Agile"
+        ],
+        "answer": "Paramétrique",
+        "why": "L'estimation paramétrique.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 84,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "single",
+        "prompt": "Avec Do, Dp et Dc, la durée moyenne DM se calcule par :",
+        "options": [
+          "(Do + Dp + 4Dc) / 6",
+          "(Do + Dp + Dc) / 3",
+          "(4Do + Dp + Dc) / 6",
+          "(Do + 4Dp + Dc) / 6"
+        ],
+        "answer": "(Do + Dp + 4Dc) / 6",
+        "why": "DM = (Do + Dp + 4Dc) / 6.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 85,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "single",
+        "prompt": "Une tâche a Do = 2 jours, Dp = 14 jours et Dc = 5 jours. DM vaut :",
+        "options": [
+          "5 jours",
+          "6 jours",
+          "7 jours",
+          "7,5 jours"
+        ],
+        "answer": "6 jours",
+        "why": "DM = (2 + 14 + 20) / 6 = 6 jours.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 86,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "single",
+        "prompt": "Un travail de 10 jours-homme réalisé par une personne disponible à 50 % prendra :",
+        "options": [
+          "5 jours",
+          "10 jours",
+          "20 jours",
+          "50 jours"
+        ],
+        "answer": "20 jours",
+        "why": "10 jours-homme à 50% = 20 jours.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 87,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "vf",
+        "prompt": "Le diagramme de Gantt se fait une fois au début et ne change plus.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Faux",
+        "why": "Faux. Il faut le mettre à jour régulièrement.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 88,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "single",
+        "prompt": "Le principe de la méthode MPM est :",
+        "options": [
+          "Réduire la durée totale du projet en étudiant les délais sans tenir compte des charges",
+          "Répartir le budget entre les services",
+          "Classer les risques par type",
+          "Organiser les sprints"
+        ],
+        "answer": "Réduire la durée totale du projet en étudiant les délais sans tenir compte des charges",
+        "why": "Réduire la durée totale d'un projet.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 89,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "single",
+        "prompt": "Dans un diagramme de Gantt :",
+        "options": [
+          "L'axe horizontal représente le temps et l'axe vertical les tâches",
+          "L'axe horizontal représente les tâches et l'axe vertical le temps",
+          "Les deux axes représentent le coût",
+          "Il n'y a pas d'axes"
+        ],
+        "answer": "L'axe horizontal représente le temps et l'axe vertical les tâches",
+        "why": "Axe horizontal = temps, vertical = tâches.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 90,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "single",
+        "prompt": "L'inconvénient du diagramme de Gantt est :",
+        "options": [
+          "Il ne représente pas l'enchaînement des tâches",
+          "Il est très difficile à lire",
+          "Il ne montre pas la durée des tâches",
+          "Il ne s'utilise jamais avec MPM"
+        ],
+        "answer": "Il ne représente pas l'enchaînement des tâches",
+        "why": "Il ne représente pas l'enchaînement des tâches.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 91,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "multi",
+        "prompt": "Dans l'exemple MPM du cours, cochez les tâches critiques :",
+        "options": [
+          "B",
+          "E",
+          "C",
+          "F"
+        ],
+        "answer": [
+          "B",
+          "E",
+          "F"
+        ],
+        "why": "Les tâches critiques sont B, E, F, L et M.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 92,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "vf",
+        "prompt": "Une tâche critique a une marge nulle : si elle prend du retard, tout le projet est retardé.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Vrai",
+        "why": "Vrai. Les tâches du chemin critique ne peuvent pas subir de retard.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 93,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "multi",
+        "prompt": "Le dossier de faisabilité aborde les aspects :",
+        "options": [
+          "Techniques",
+          "Financiers",
+          "Calendaires",
+          "Publicitaires"
+        ],
+        "answer": [
+          "Techniques",
+          "Financiers",
+          "Calendaires"
+        ],
+        "why": "Aspects techniques, qualité, financiers et calendaires.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 94,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "single",
+        "prompt": "Exemple du site web : A(3j), B(2j, après A), C(4j, après B), D(5j, après B), E(7j, après D), F(4j, après C). Le chemin critique est :",
+        "options": [
+          "A B C F",
+          "A B D E",
+          "A C D E",
+          "A B D F"
+        ],
+        "answer": "A B D E",
+        "why": "A B D E = 17 jours, le plus long.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 95,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "multi",
+        "prompt": "Pour mettre sur pied un échéancier, cochez les étapes citées :",
+        "options": [
+          "Énumérer les étapes et définir les échéances",
+          "Ordonner vos tâches",
+          "Partager votre échéancier avec l'équipe",
+          "Cacher le planning aux parties prenantes"
+        ],
+        "answer": [
+          "Énumérer les étapes et définir les échéances",
+          "Ordonner vos tâches",
+          "Partager votre échéancier avec l'équipe"
+        ],
+        "why": "Les 4 étapes du cours.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 96,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "single",
+        "prompt": "PERT signifie :",
+        "options": [
+          "Program Evaluation and Review Technic",
+          "Project Estimation and Risk Tool",
+          "Planning Evaluation and Resource Table",
+          "Process Execution and Review Task"
+        ],
+        "answer": "Program Evaluation and Review Technic",
+        "why": "Program Evaluation and Review Technic.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 97,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "single",
+        "prompt": "Parmi les types de ressources, donnez celui qui n'est pas cité dans le cours :",
+        "options": [
+          "Ressources humaines",
+          "Ressources matérielles",
+          "Ressources juridiques",
+          "Ressources en temps"
+        ],
+        "answer": "Ressources juridiques",
+        "why": "Le cours cite humaines, matérielles, financières et en temps.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 98,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "single",
+        "prompt": "Pour effectuer un suivi des ressources avec des KPI, on compare :",
+        "options": [
+          "Le prévisionnel avec le réalisé",
+          "Le client avec le fournisseur",
+          "Le Gantt avec la charte graphique",
+          "Le sprint avec la rétrospective"
+        ],
+        "answer": "Le prévisionnel avec le réalisé",
+        "why": "On compare le prévisionnel et le réalisé.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 99,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "single",
+        "prompt": "Dans la phase de faisabilité, la maîtrise des coûts utilise d'abord une estimation :",
+        "options": [
+          "Analogique",
+          "Analytique",
+          "Contractuelle",
+          "Agile"
+        ],
+        "answer": "Analogique",
+        "why": "L'estimation analogique à partir de projets analogues.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 100,
+        "group": "P2 Ch2 : Préparer le projet",
+        "type": "single",
+        "prompt": "Dans le dossier de faisabilité, l'analyse SWOT signifie :",
+        "options": [
+          "Forces, Faiblesses, Opportunités, Menaces",
+          "Sprint, Workflow, Objectifs, Tâches",
+          "Stratégie, Web, Organisation, Temps",
+          "Sécurité, Qualité, Organisation, Tests"
+        ],
+        "answer": "Forces, Faiblesses, Opportunités, Menaces",
+        "why": "Strengths, Weaknesses, Opportunities, Threats.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 101,
+        "group": "P3 : Agile Scrum",
+        "type": "single",
+        "prompt": "L'objectif phare de la méthode Scrum est :",
+        "options": [
+          "Améliorer la productivité des équipes tout en optimisant le produit grâce aux feedbacks réguliers du marché",
+          "Supprimer le client du projet",
+          "Rédiger une documentation exhaustive",
+          "Suivre un plan sans aucun changement"
+        ],
+        "answer": "Améliorer la productivité des équipes tout en optimisant le produit grâce aux feedbacks réguliers du marché",
+        "why": "Améliorer la productivité grâce aux feedbacks réguliers.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 102,
+        "group": "P3 : Agile Scrum",
+        "type": "single",
+        "prompt": "Dans le langage du rugby, « Scrum » signifie :",
+        "options": [
+          "La mêlée",
+          "Le panneau",
+          "Le sprint",
+          "L'essai"
+        ],
+        "answer": "La mêlée",
+        "why": "« Panneau » correspond à Kanban.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 103,
+        "group": "P3 : Agile Scrum",
+        "type": "single",
+        "prompt": "Le Manifeste Agile a été rédigé en :",
+        "options": [
+          "1970",
+          "1980",
+          "2001",
+          "2010"
+        ],
+        "answer": "2001",
+        "why": "Déclaration rédigée en 2001.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 104,
+        "group": "P3 : Agile Scrum",
+        "type": "multi",
+        "prompt": "Cochez les valeurs du Manifeste Agile :",
+        "options": [
+          "Les individus et les interactions plus que les processus et les outils",
+          "Des logiciels opérationnels plus qu'une documentation exhaustive",
+          "Le suivi d'un plan plus que l'adaptation au changement",
+          "La collaboration avec les clients plus que la négociation contractuelle"
+        ],
+        "answer": [
+          "Les individus et les interactions plus que les processus et les outils",
+          "Des logiciels opérationnels plus qu'une documentation exhaustive",
+          "La collaboration avec les clients plus que la négociation contractuelle"
+        ],
+        "why": "La 4e valeur est l'inverse : l'adaptation au changement plus que le suivi d'un plan.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 105,
+        "group": "P3 : Agile Scrum",
+        "type": "single",
+        "prompt": "Lors de la Sprint Review :",
+        "options": [
+          "On fait une démo et le destinataire confirme si la fonctionnalité marche comme souhaité",
+          "On choisit les user stories du prochain sprint",
+          "On fait la réunion debout du matin",
+          "On rédige le contrat avec le client"
+        ],
+        "answer": "On fait une démo et le destinataire confirme si la fonctionnalité marche comme souhaité",
+        "why": "On teste les bénéfices de la fonctionnalité.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 106,
+        "group": "P3 : Agile Scrum",
+        "type": "single",
+        "prompt": "Les itérations doivent durer :",
+        "options": [
+          "Deux à trois semaines",
+          "Six mois",
+          "Un an",
+          "Une journée"
+        ],
+        "answer": "Deux à trois semaines",
+        "why": "Itérations courtes de deux à trois semaines.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 107,
+        "group": "P3 : Agile Scrum",
+        "type": "vf",
+        "prompt": "Dans une équipe agile, le micro management est à bannir.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Vrai",
+        "why": "Vrai. Contrôler étroitement l'équipe ne la motive pas.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 108,
+        "group": "P3 : Agile Scrum",
+        "type": "single",
+        "prompt": "Laquelle ne fait pas partie des principes du Manifeste Agile ?",
+        "options": [
+          "Privilégier le dialogue en face à face",
+          "Minimiser la quantité de travail inutile",
+          "Négocier fortement chaque changement avec le client",
+          "Faire avancer le projet à un rythme soutenable et constant"
+        ],
+        "answer": "Négocier fortement chaque changement avec le client",
+        "why": "Le Manifeste accepte les demandes de changement, même tard.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 109,
+        "group": "P3 : Agile Scrum",
+        "type": "single",
+        "prompt": "La phase Pre-game de Scrum traite de :",
+        "options": [
+          "La planification et l'architecture",
+          "Le sprint et la réunion Scrum",
+          "La démo et la clôture",
+          "La maintenance"
+        ],
+        "answer": "La planification et l'architecture",
+        "why": "Pre-game : planification + architecture.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 110,
+        "group": "P3 : Agile Scrum",
+        "type": "single",
+        "prompt": "Dans quelle phase Scrum le travail est-il accompli ?",
+        "options": [
+          "Game",
+          "Pre-game",
+          "Post-game",
+          "Aucune"
+        ],
+        "answer": "Game",
+        "why": "La phase Game.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 111,
+        "group": "P3 : Agile Scrum",
+        "type": "multi",
+        "prompt": "À la fin de chaque sprint, les membres doivent :",
+        "options": [
+          "Actualiser un burndown chart",
+          "Participer à la réunion de revue de sprint",
+          "Participer à la réunion rétrospective",
+          "Réécrire tout le cahier des charges"
+        ],
+        "answer": [
+          "Actualiser un burndown chart",
+          "Participer à la réunion de revue de sprint",
+          "Participer à la réunion rétrospective"
+        ],
+        "why": "Les trois actions en fin de sprint.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 112,
+        "group": "P3 : Agile Scrum",
+        "type": "single",
+        "prompt": "Le Scrum Master :",
+        "options": [
+          "Guide l'avancement et s'assure que les principes Scrum sont respectés",
+          "Est le client final",
+          "Valide seul les fonctionnalités",
+          "Est le supérieur hiérarchique des développeurs"
+        ],
+        "answer": "Guide l'avancement et s'assure que les principes Scrum sont respectés",
+        "why": "Coordinateur des équipes, il lève les obstacles.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 113,
+        "group": "P3 : Agile Scrum",
+        "type": "multi",
+        "prompt": "Cochez les rôles du Product Owner :",
+        "options": [
+          "Définir les spécificités fonctionnelles du produit",
+          "Les prioriser avec l'équipe",
+          "Valider les fonctionnalités développées",
+          "Imposer une hiérarchie entre les développeurs"
+        ],
+        "answer": [
+          "Définir les spécificités fonctionnelles du produit",
+          "Les prioriser avec l'équipe",
+          "Valider les fonctionnalités développées"
+        ],
+        "why": "En Scrum il n'y a pas de hiérarchie entre développeurs.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 114,
+        "group": "P3 : Agile Scrum",
+        "type": "single",
+        "prompt": "Idéalement, une équipe Scrum contient :",
+        "options": [
+          "2 à 4 personnes",
+          "6 à 10 personnes",
+          "15 à 20 personnes",
+          "Plus de 30 personnes"
+        ],
+        "answer": "6 à 10 personnes",
+        "why": "Idéalement 6 à 10 personnes.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 115,
+        "group": "P3 : Agile Scrum",
+        "type": "single",
+        "prompt": "Le Daily Scrum est une réunion :",
+        "options": [
+          "De 5 à 10 minutes, debout, chaque matin",
+          "D'une journée en fin de sprint",
+          "Mensuelle avec la direction",
+          "Réservée au Product Owner"
+        ],
+        "answer": "De 5 à 10 minutes, debout, chaque matin",
+        "why": "Ce qu'on a fait hier, les problèmes, ce qu'on va faire.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 116,
+        "group": "P3 : Agile Scrum",
+        "type": "single",
+        "prompt": "La Sprint Retrospective :",
+        "options": [
+          "Vient juste après la revue de sprint et vise l'amélioration continue",
+          "Ouvre le projet avant le product backlog",
+          "Remplace le Daily Scrum",
+          "Sert à signer le contrat"
+        ],
+        "answer": "Vient juste après la revue de sprint et vise l'amélioration continue",
+        "why": "L'équipe échange sur les réussites et les difficultés.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 117,
+        "group": "P3 : Agile Scrum",
+        "type": "single",
+        "prompt": "Le Sprint Backlog appartient uniquement à :",
+        "options": [
+          "L'équipe de développement",
+          "Le client",
+          "La direction",
+          "Les stakeholders"
+        ],
+        "answer": "L'équipe de développement",
+        "why": "Il appartient uniquement à l'équipe de développement.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 118,
+        "group": "P3 : Agile Scrum",
+        "type": "single",
+        "prompt": "Le sprint planning meeting permet de :",
+        "options": [
+          "Sélectionner dans le product backlog les exigences les plus prioritaires",
+          "Faire le bilan des réussites et des difficultés",
+          "Présenter une démo au client",
+          "Clôturer le projet"
+        ],
+        "answer": "Sélectionner dans le product backlog les exigences les plus prioritaires",
+        "why": "Les user stories retenues forment le sprint backlog.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 119,
+        "group": "P3 : Agile Scrum",
+        "type": "single",
+        "prompt": "Pendant le sprint, le tableau est divisé en trois colonnes :",
+        "options": [
+          "À faire, en cours, réalisé",
+          "Analyse, conception, tests",
+          "Client, équipe, Product Owner",
+          "Lundi, mercredi, vendredi"
+        ],
+        "answer": "À faire, en cours, réalisé",
+        "why": "Chaque tâche est un post-it qui se déplace.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 120,
+        "group": "P3 : Agile Scrum",
+        "type": "multi",
+        "prompt": "Cochez les artefacts Scrum :",
+        "options": [
+          "Le Product Backlog",
+          "Le Sprint Backlog",
+          "L'incrément de produit",
+          "Le burndown chart"
+        ],
+        "answer": [
+          "Le Product Backlog",
+          "Le Sprint Backlog",
+          "L'incrément de produit"
+        ],
+        "why": "Les 3 artefacts Scrum.",
+        "points": null,
+        "raw": {}
+      }
+    ]
+  },
+  {
+    "id": "poo-java-s3",
+    "year": 2,
+    "subject": "POO Java",
+    "title": "Examen d'entraînement",
+    "source": "Pr. El Abdellaoui Said, ESTS Safi",
+    "tags": [
+      "Exam"
+    ],
+    "published": true,
+    "groups": [
+      {
+        "title": "Le paradigme objet",
+        "label": "Le paradigme objet",
+        "context": "En procedural, les donnees (variables) et les traitements (fonctions) vivent separement. La POO les regroupe dans une meme entite : l'objet."
+      },
+      {
+        "title": "Java, la machine : JVM, bytecode, JDK",
+        "label": "Java, la machine : JVM, bytecode, JDK",
+        "context": "Un programme Java n'est pas execute directement par le processeur : il passe par une compilation en bytecode, puis par une machine virtuelle."
+      },
+      {
+        "title": "Premier programme, main, packages",
+        "label": "Premier programme, main, packages",
+        "context": "Tout code Java vit dans une classe, et l'execution commence par la methode main."
+      },
+      {
+        "title": "Attributs, methodes, instanciation",
+        "label": "Attributs, methodes, instanciation",
+        "context": "Une classe a deux parties : les attributs (l'etat) et les methodes (le comportement)."
+      },
+      {
+        "title": "Les constructeurs",
+        "label": "Les constructeurs",
+        "context": "Un constructeur est une methode speciale, appelee automatiquement par new."
+      },
+      {
+        "title": "L'encapsulation",
+        "label": "L'encapsulation",
+        "context": "Encapsuler, c'est cacher l'etat interne (attributs private) et forcer l'acces par des methodes."
+      },
+      {
+        "title": "Afficher et comparer : toString, equals",
+        "label": "Afficher et comparer : toString, equals",
+        "context": "toString() et equals() sont definies dans Object ; on les redefinit pour decrire et comparer un objet par son contenu."
+      },
+      {
+        "title": "Copier un objet, et le mot static",
+        "label": "Copier un objet, et le mot static",
+        "context": "Affecter p2 = p1 ne copie pas l'objet. Le mot static cree des membres de classe partages."
+      },
+      {
+        "title": "Heritage et extends",
+        "label": "Heritage et extends",
+        "context": "L'heritage range le commun dans une classe mere ; chaque fille recupere ce commun et ajoute son extra."
+      },
+      {
+        "title": "Redefinition, super et polymorphisme",
+        "label": "Redefinition, super et polymorphisme",
+        "context": "Une fille peut redefinir une methode heritee. Java choisit dynamiquement la methode selon le vrai type."
+      },
+      {
+        "title": "Constructeurs & heritage, final, instanceof",
+        "label": "Constructeurs & heritage, final, instanceof",
+        "context": "A la construction d'une fille, il faut initialiser les attributs herites (via super) puis les attributs propres."
+      },
+      {
+        "title": "Tableaux dynamiques : ArrayList",
+        "label": "Tableaux dynamiques : ArrayList",
+        "context": "Un tableau statique a une taille figee. Un ArrayList peut grandir et retrecir."
+      },
+      {
+        "title": "Familles de collections et architecture",
+        "label": "Familles de collections et architecture",
+        "context": "Le framework distingue List, Set, Map."
+      },
+      {
+        "title": "Classes et methodes abstraites",
+        "label": "Classes et methodes abstraites",
+        "context": "Quand une methode ne peut pas etre definie dans la mere, on la declare abstraite."
+      },
+      {
+        "title": "Les interfaces",
+        "label": "Les interfaces",
+        "context": "Java ne permet que l'heritage simple. L'interface impose un contrat commun."
+      },
+      {
+        "title": "Exceptions : hierarchie et try / catch",
+        "label": "Exceptions : hierarchie et try / catch",
+        "context": "Une exception est une erreur qui arrete le programme. On l'attrape avec try / catch."
+      },
+      {
+        "title": "throw, throws, finally et exceptions personnalisees",
+        "label": "throw, throws, finally et exceptions personnalisees",
+        "context": "throw lance une exception, throws la declare a l'entete, finally fait le menage."
+      },
+      {
+        "title": "Etude de cas : flotte de vehicules",
+        "label": "Etude de cas : flotte de vehicules",
+        "context": "Une societe gere une flotte. Vehicule est abstraite ; VoitureElectrique implemente Rechargeable.",
+        "visual": {
+          "tag": "code",
+          "content": "abstract class Vehicule {\n    protected String immatriculation;\n    public abstract double coutParKm();\n    public double coutTrajet(double km) { return coutParKm() * km; }\n}\nclass Moto extends Vehicule {\n    public double coutParKm() { return 2.0; }\n}\nclass Camion extends Vehicule {\n    private double charge;\n    public double coutParKm() { return 5.0 + charge * 0.5; }\n}\nclass VoitureElectrique extends Vehicule implements Rechargeable {\n    public double coutParKm() { return 1.0; }\n    public void recharger() { System.out.println(\"Recharge en cours\"); }\n}"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": 1,
+        "group": "Le paradigme objet",
+        "type": "single",
+        "prompt": "Qu'est-ce qu'une classe en POO ?",
+        "options": [
+          "Un modele (un plan) qui decrit des attributs et des methodes",
+          "Un objet deja cree en memoire",
+          "Une variable de type primitif",
+          "Un package de l'API Java"
+        ],
+        "answer": "Un modele (un plan) qui decrit des attributs et des methodes",
+        "why": "La classe est le plan ; l'objet est une maison construite a partir de ce plan.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 2,
+        "group": "Le paradigme objet",
+        "type": "single",
+        "prompt": "Qu'est-ce qu'un objet ?",
+        "options": [
+          "Une instance concrete d'une classe",
+          "Le plan abstrait d'une classe",
+          "Un mot-cle du langage",
+          "Un fichier .class"
+        ],
+        "answer": "Une instance concrete d'une classe",
+        "why": "Un objet est une instance : une realisation concrete en memoire.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 3,
+        "group": "Le paradigme objet",
+        "type": "vf",
+        "prompt": "En programmation procedurale, les donnees et les traitements sont regroupes dans une meme entite.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Faux",
+        "why": "C'est justement ce que fait la POO. En procedural, variables et fonctions sont separees.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 4,
+        "group": "Le paradigme objet",
+        "type": "multi",
+        "prompt": "Quelles notions appartiennent a la POO ?",
+        "options": [
+          "Encapsulation",
+          "Heritage",
+          "Polymorphisme",
+          "Abstraction",
+          "Preprocesseur",
+          "Pointeur arithmetique"
+        ],
+        "answer": [
+          "Encapsulation",
+          "Heritage",
+          "Polymorphisme",
+          "Abstraction"
+        ],
+        "why": "Le cours cite encapsulation, abstraction, heritage, polymorphisme, genericite et interface.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 5,
+        "group": "Le paradigme objet",
+        "type": "text",
+        "prompt": "Mot-cle qui cree un objet a partir d'une classe (ex : `___ Rectangle()`).",
+        "options": [],
+        "answer": "new",
+        "why": "`new Rectangle()` construit un objet reel en memoire.",
+        "points": null,
+        "raw": {
+          "format": "Un seul mot.",
+          "mode": "code"
+        }
+      },
+      {
+        "id": 6,
+        "group": "Le paradigme objet",
+        "type": "vf",
+        "prompt": "Une variable de type objet contient directement l'objet, pas son adresse.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Faux",
+        "why": "Une variable objet contient une reference (adresse) vers l'objet.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 7,
+        "group": "Java, la machine : JVM, bytecode, JDK",
+        "type": "order",
+        "prompt": "Remettez dans l'ordre la chaine d'execution d'un programme Java.",
+        "options": [],
+        "answer": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "why": "Le code source est compile par javac en bytecode .class, que la JVM traduit a la volee.",
+        "points": null,
+        "raw": {
+          "rows": [
+            "Fichier .java (code source)",
+            "javac (compilateur)",
+            "Fichier .class (bytecode)",
+            "JVM",
+            "Machine"
+          ]
+        }
+      },
+      {
+        "id": 8,
+        "group": "Java, la machine : JVM, bytecode, JDK",
+        "type": "drop",
+        "prompt": "Associez chaque sigle a son role.",
+        "options": [
+          "Traduit le bytecode en code machine",
+          "JVM + bibliotheques : pour executer",
+          "JRE + outils : pour developper",
+          "Le compilateur",
+          "Un editeur de texte"
+        ],
+        "answer": [
+          "Traduit le bytecode en code machine",
+          "JVM + bibliotheques : pour executer",
+          "JRE + outils : pour developper",
+          "Le compilateur"
+        ],
+        "why": "Poupees russes : JVM dans JRE, JRE dans JDK.",
+        "points": null,
+        "raw": {
+          "rows": [
+            "JVM",
+            "JRE",
+            "JDK",
+            "javac"
+          ]
+        }
+      },
+      {
+        "id": 9,
+        "group": "Java, la machine : JVM, bytecode, JDK",
+        "type": "single",
+        "prompt": "Pourquoi Java est-il portable (write once, run anywhere) ?",
+        "options": [
+          "Le bytecode .class est identique partout ; seule la JVM change d'une machine a l'autre",
+          "Parce qu'il n'a pas besoin d'etre compile",
+          "Parce qu'il s'ecrit directement en binaire",
+          "Parce qu'il n'utilise pas de classes"
+        ],
+        "answer": "Le bytecode .class est identique partout ; seule la JVM change d'une machine a l'autre",
+        "why": "On compile une fois ; le meme .class tourne sur toute machine disposant d'une JVM.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 10,
+        "group": "Java, la machine : JVM, bytecode, JDK",
+        "type": "vf",
+        "prompt": "Un fichier .class compile sous Windows ne peut pas s'executer sous Linux.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Faux",
+        "why": "Le bytecode est portable.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 11,
+        "group": "Java, la machine : JVM, bytecode, JDK",
+        "type": "text",
+        "prompt": "Commande qui compile le fichier Hello.java.",
+        "options": [],
+        "answer": "javac Hello.java",
+        "why": "javac produit Hello.class.",
+        "points": null,
+        "raw": {
+          "format": "La commande complete.",
+          "mode": "code"
+        }
+      },
+      {
+        "id": 12,
+        "group": "Java, la machine : JVM, bytecode, JDK",
+        "type": "text",
+        "prompt": "Commande qui execute la classe Hello (sans extension).",
+        "options": [],
+        "answer": "java Hello",
+        "why": "La JVM execute le bytecode.",
+        "points": null,
+        "raw": {
+          "format": "La commande complete.",
+          "mode": "code"
+        }
+      },
+      {
+        "id": 13,
+        "group": "Premier programme, main, packages",
+        "type": "text",
+        "prompt": "Completez l'entete du point d'entree : `public static void ___(String[] args)`.",
+        "options": [],
+        "answer": "main",
+        "why": "main est le point d'entree.",
+        "points": null,
+        "raw": {
+          "format": "Un seul mot.",
+          "mode": "code"
+        }
+      },
+      {
+        "id": 14,
+        "group": "Premier programme, main, packages",
+        "type": "single",
+        "prompt": "Pourquoi la methode main est-elle static ?",
+        "options": [
+          "Pour pouvoir s'executer sans creer d'objet d'abord",
+          "Pour renvoyer une valeur a la JVM",
+          "Pour etre privee",
+          "Pour etre heritee par les sous-classes"
+        ],
+        "answer": "Pour pouvoir s'executer sans creer d'objet d'abord",
+        "why": "static permet d'executer main avant toute instanciation.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 15,
+        "group": "Premier programme, main, packages",
+        "type": "drop",
+        "prompt": "Role de chaque mot dans `public static void main(String[] args)`.",
+        "options": [
+          "Accessible par la JVM, exterieure a la classe",
+          "Execute sans instance",
+          "Ne renvoie rien",
+          "Arguments de la ligne de commande",
+          "Leve une exception"
+        ],
+        "answer": [
+          "Accessible par la JVM, exterieure a la classe",
+          "Execute sans instance",
+          "Ne renvoie rien",
+          "Arguments de la ligne de commande"
+        ],
+        "why": "Chaque mot joue un role precis.",
+        "points": null,
+        "raw": {
+          "rows": [
+            "public",
+            "static",
+            "void",
+            "String[] args"
+          ]
+        }
+      },
+      {
+        "id": 16,
+        "group": "Premier programme, main, packages",
+        "type": "text",
+        "prompt": "Import necessaire pour lire au clavier avec Scanner.",
+        "options": [],
+        "answer": "import java.util.Scanner;",
+        "why": "Scanner vient du package java.util.",
+        "points": null,
+        "raw": {
+          "format": "La ligne complete, avec le point-virgule.",
+          "mode": "code"
+        }
+      },
+      {
+        "id": 17,
+        "group": "Premier programme, main, packages",
+        "type": "single",
+        "prompt": "Qu'est-ce qu'un package ?",
+        "options": [
+          "Un regroupement logique de classes et d'interfaces",
+          "Une methode statique",
+          "Un type primitif",
+          "Un synonyme de classe"
+        ],
+        "answer": "Un regroupement logique de classes et d'interfaces",
+        "why": "Un package organise les classes.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 18,
+        "group": "Premier programme, main, packages",
+        "type": "multi",
+        "prompt": "Comment afficher une chaine et une erreur ?",
+        "options": [
+          "`System.out.println(...)` pour la sortie standard",
+          "`System.err.println(...)` pour l'erreur",
+          "`System.in.println(...)` pour afficher",
+          "`Scanner.print(...)` pour la sortie"
+        ],
+        "answer": [
+          "`System.out.println(...)` pour la sortie standard",
+          "`System.err.println(...)` pour l'erreur"
+        ],
+        "why": "out est la sortie standard, err la sortie d'erreur.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 19,
+        "group": "Attributs, methodes, instanciation",
+        "type": "text",
+        "prompt": "Instanciez un objet r de la classe Rectangle avec le constructeur sans argument.",
+        "options": [],
+        "answer": "Rectangle r = new Rectangle();",
+        "why": "new construit l'objet, r est la reference.",
+        "points": null,
+        "raw": {
+          "format": "L'instruction complete.",
+          "mode": "code",
+          "accept": [
+            "Rectangle r=new Rectangle();"
+          ]
+        }
+      },
+      {
+        "id": 20,
+        "group": "Attributs, methodes, instanciation",
+        "type": "single",
+        "prompt": "Dans `Rectangle r = new Rectangle();`, que contient la variable r ?",
+        "options": [
+          "Une reference (adresse) vers l'objet",
+          "L'objet lui-meme recopie",
+          "Une valeur primitive",
+          "Le nom de la classe"
+        ],
+        "answer": "Une reference (adresse) vers l'objet",
+        "why": "r ne contient pas l'objet mais une fleche vers lui.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 21,
+        "group": "Attributs, methodes, instanciation",
+        "type": "drop",
+        "prompt": "Representation UML d'une classe : que contient chaque compartiment ?",
+        "options": [
+          "Nom de la classe",
+          "Attributs",
+          "Methodes",
+          "Les packages importes"
+        ],
+        "answer": [
+          "Nom de la classe",
+          "Attributs",
+          "Methodes"
+        ],
+        "why": "Nom en haut, attributs au milieu, methodes en bas.",
+        "points": null,
+        "raw": {
+          "rows": [
+            "Compartiment du haut",
+            "Compartiment du milieu",
+            "Compartiment du bas"
+          ]
+        }
+      },
+      {
+        "id": 22,
+        "group": "Attributs, methodes, instanciation",
+        "type": "dnd",
+        "prompt": "Classez chaque nom selon sa convention.",
+        "options": [],
+        "answer": [
+          "camelCase (variable / methode)",
+          "camelCase (variable / methode)",
+          "PascalCase (classe)",
+          "PascalCase (classe)"
+        ],
+        "why": "Variables et methodes en camelCase, classes en PascalCase.",
+        "points": null,
+        "raw": {
+          "cats": [
+            "camelCase (variable / methode)",
+            "PascalCase (classe)"
+          ],
+          "items": [
+            "nombreEtudiant",
+            "calculerSomme",
+            "CompteBancaire",
+            "Rectangle"
+          ]
+        }
+      },
+      {
+        "id": 23,
+        "group": "Attributs, methodes, instanciation",
+        "type": "vf",
+        "prompt": "Deux objets crees par deux `new` separes partagent la meme adresse.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Faux",
+        "why": "Chaque new cree un objet distinct.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 24,
+        "group": "Attributs, methodes, instanciation",
+        "type": "single",
+        "prompt": "Laquelle de ces methodes ne renvoie rien ?",
+        "options": [
+          "`void afficher()`",
+          "`double surface()`",
+          "`int getX()`",
+          "`String getNom()`"
+        ],
+        "answer": "`void afficher()`",
+        "why": "void signifie qu'aucune valeur n'est renvoyee.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 25,
+        "group": "Les constructeurs",
+        "type": "multi",
+        "prompt": "Quelles regles s'appliquent a un constructeur en Java ?",
+        "options": [
+          "Il porte exactement le nom de la classe",
+          "Il n'a aucun type de retour",
+          "Une classe peut en avoir plusieurs (surcharge)",
+          "Il renvoie toujours void",
+          "Il est herite par les sous-classes"
+        ],
+        "answer": [
+          "Il porte exactement le nom de la classe",
+          "Il n'a aucun type de retour",
+          "Une classe peut en avoir plusieurs (surcharge)"
+        ],
+        "why": "Les constructeurs ne sont pas herites.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 26,
+        "group": "Les constructeurs",
+        "type": "vf",
+        "prompt": "Si vous ecrivez un constructeur parametre, Java fournit quand meme le constructeur par defaut.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Faux",
+        "why": "Des que vous ecrivez un constructeur, Java ne fournit plus le constructeur par defaut.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 27,
+        "group": "Les constructeurs",
+        "type": "single",
+        "prompt": "Une classe n'a que `Point(double x, double y)`. Que donne `new Point();` ?",
+        "options": [
+          "Une erreur de compilation",
+          "Un point (0, 0)",
+          "Un point null",
+          "Rien, l'appel est ignore"
+        ],
+        "answer": "Une erreur de compilation",
+        "why": "Le constructeur sans argument n'existe plus.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 28,
+        "group": "Les constructeurs",
+        "type": "text",
+        "prompt": "Dans un constructeur, comment designer l'attribut nom quand le parametre s'appelle aussi nom ?",
+        "options": [],
+        "answer": "this.nom",
+        "why": "this.nom = l'attribut de l'objet courant.",
+        "points": null,
+        "raw": {
+          "format": "Ecrivez la reference a l'attribut.",
+          "mode": "code"
+        }
+      },
+      {
+        "id": 29,
+        "group": "Les constructeurs",
+        "type": "single",
+        "prompt": "Pourquoi `Point(double x)` et `Point(double y)` provoquent une erreur ?",
+        "options": [
+          "Ils ont la meme liste de types de parametres (un double)",
+          "x et y sont des mots reserves",
+          "Un constructeur ne peut pas avoir de parametre",
+          "Il manque le type de retour"
+        ],
+        "answer": "Ils ont la meme liste de types de parametres (un double)",
+        "why": "La surcharge se joue sur les types et le nombre de parametres.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 30,
+        "group": "Les constructeurs",
+        "type": "single",
+        "prompt": "En Java, qui detruit un objet dont plus aucune reference ne pointe vers lui ?",
+        "options": [
+          "Le ramasse-miettes (garbage collector)",
+          "Le programmeur avec delete",
+          "Le constructeur",
+          "La JVM au demarrage"
+        ],
+        "answer": "Le ramasse-miettes (garbage collector)",
+        "why": "Java gere la memoire automatiquement via le garbage collector.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 31,
+        "group": "L'encapsulation",
+        "type": "drop",
+        "prompt": "D'ou peut-on acceder a un membre selon son modificateur ?",
+        "options": [
+          "Meme classe seulement",
+          "Classe + meme package",
+          "Classe + package + sous-classes",
+          "Partout",
+          "Meme methode seulement"
+        ],
+        "answer": [
+          "Meme classe seulement",
+          "Classe + meme package",
+          "Classe + package + sous-classes",
+          "Partout"
+        ],
+        "why": "Du plus ferme (private) au plus ouvert (public).",
+        "points": null,
+        "raw": {
+          "rows": [
+            "private",
+            "(aucun) package",
+            "protected",
+            "public"
+          ]
+        }
+      },
+      {
+        "id": 32,
+        "group": "L'encapsulation",
+        "type": "single",
+        "prompt": "Pourquoi declare-t-on les attributs private ?",
+        "options": [
+          "Pour cacher l'etat et forcer le passage par des methodes controlees",
+          "Pour accelerer le programme",
+          "Pour eviter d'ecrire des constructeurs",
+          "Pour les rendre statiques"
+        ],
+        "answer": "Pour cacher l'etat et forcer le passage par des methodes controlees",
+        "why": "Avec private + getters/setters, on garde la main.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 33,
+        "group": "L'encapsulation",
+        "type": "text",
+        "prompt": "Ecrivez le getter de l'attribut `private String nom;`.",
+        "options": [],
+        "answer": "public String getNom(){return nom;}",
+        "why": "Un getter public renvoie l'attribut prive.",
+        "points": null,
+        "raw": {
+          "format": "La methode complete.",
+          "mode": "code",
+          "accept": [
+            "public String getNom(){return this.nom;}"
+          ]
+        }
+      },
+      {
+        "id": 34,
+        "group": "L'encapsulation",
+        "type": "text",
+        "prompt": "Ecrivez le setter de l'attribut `private int age;` (parametre age).",
+        "options": [],
+        "answer": "public void setAge(int age){this.age=age;}",
+        "why": "this.age leve l'ambiguite.",
+        "points": null,
+        "raw": {
+          "format": "La methode complete.",
+          "mode": "code"
+        }
+      },
+      {
+        "id": 35,
+        "group": "L'encapsulation",
+        "type": "vf",
+        "prompt": "Un attribut private est accessible directement depuis une autre classe avec `objet.attribut`.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Faux",
+        "why": "private reste enferme dans sa classe.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 36,
+        "group": "L'encapsulation",
+        "type": "single",
+        "prompt": "Quel est l'interet d'un setter plutot qu'un attribut public ?",
+        "options": [
+          "Il peut controler la valeur (ex : refuser un age negatif)",
+          "Il rend l'attribut statique",
+          "Il supprime le constructeur",
+          "Il accelere l'acces"
+        ],
+        "answer": "Il peut controler la valeur (ex : refuser un age negatif)",
+        "why": "Le setter peut filtrer ce qui entre.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 37,
+        "group": "Afficher et comparer : toString, equals",
+        "type": "single",
+        "prompt": "Sans redefinir toString(), que donne `System.out.println(p)` ?",
+        "options": [
+          "Quelque chose comme `NomClasse@29c2ffg0`",
+          "Les valeurs de ses attributs",
+          "null",
+          "Une erreur de compilation"
+        ],
+        "answer": "Quelque chose comme `NomClasse@29c2ffg0`",
+        "why": "Le toString() par defaut renvoie le nom de la classe suivi de l'adresse.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 38,
+        "group": "Afficher et comparer : toString, equals",
+        "type": "vf",
+        "prompt": "`System.out.println(obj)` appelle automatiquement `obj.toString()`.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Vrai",
+        "why": "Le compilateur appelle toString() en interne.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 39,
+        "group": "Afficher et comparer : toString, equals",
+        "type": "text",
+        "prompt": "Annotation placee avant une methode qu'on redefinit.",
+        "options": [],
+        "answer": "@Override",
+        "why": "@Override fait verifier au compilateur qu'on respecte le prototype.",
+        "points": null,
+        "raw": {
+          "format": "Avec l'arobase.",
+          "mode": "code"
+        }
+      },
+      {
+        "id": 40,
+        "group": "Afficher et comparer : toString, equals",
+        "type": "single",
+        "prompt": "Pour deux objets crees separement avec les memes valeurs, `p1 == p2` vaut :",
+        "options": [
+          "false",
+          "true",
+          "null",
+          "Cela provoque une erreur"
+        ],
+        "answer": "false",
+        "why": "== compare les adresses ; deux new separes donnent deux adresses differentes.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 41,
+        "group": "Afficher et comparer : toString, equals",
+        "type": "single",
+        "prompt": "Que compare `==` applique a deux objets ?",
+        "options": [
+          "Les adresses (references)",
+          "Le contenu des attributs",
+          "Les types",
+          "Les noms de classe"
+        ],
+        "answer": "Les adresses (references)",
+        "why": "Pour les objets, == compare les references.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 42,
+        "group": "Afficher et comparer : toString, equals",
+        "type": "single",
+        "prompt": "Dans un equals, pourquoi `nom == p.nom` est une erreur alors que `age == p.age` est correct ?",
+        "options": [
+          "nom est un objet String (== compare les adresses) ; age est un primitif",
+          "nom est private",
+          "age est statique",
+          "== ne marche pas sur les int"
+        ],
+        "answer": "nom est un objet String (== compare les adresses) ; age est un primitif",
+        "why": "Sur une String, il faut .equals().",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 43,
+        "group": "Afficher et comparer : toString, equals",
+        "type": "text",
+        "prompt": "Comparez correctement le contenu de deux String nom et p.nom.",
+        "options": [],
+        "answer": "nom.equals(p.nom)",
+        "why": "Pour le contenu d'une String, on utilise .equals().",
+        "points": null,
+        "raw": {
+          "format": "L'expression seule.",
+          "mode": "code"
+        }
+      },
+      {
+        "id": 44,
+        "group": "Copier un objet, et le mot static",
+        "type": "single",
+        "prompt": "Apres `Person p2 = p1;`, combien d'objets existent ?",
+        "options": [
+          "Un seul (deux references vers lui)",
+          "Deux copies distinctes",
+          "Zero",
+          "Trois"
+        ],
+        "answer": "Un seul (deux references vers lui)",
+        "why": "p2 = p1 recopie l'adresse, pas l'objet.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 45,
+        "group": "Copier un objet, et le mot static",
+        "type": "vf",
+        "prompt": "Avec un constructeur de copie, modifier p1 modifie aussi p2.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Faux",
+        "why": "Le constructeur de copie cree un objet independant.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 46,
+        "group": "Copier un objet, et le mot static",
+        "type": "vf",
+        "prompt": "Java fournit automatiquement un constructeur de copie.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Faux",
+        "why": "Il n'existe pas de constructeur de copie automatique en Java.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 47,
+        "group": "Copier un objet, et le mot static",
+        "type": "single",
+        "prompt": "Un attribut declare static est :",
+        "options": [
+          "Partage par tous les objets de la classe (une seule case memoire)",
+          "Propre a chaque objet",
+          "Toujours private",
+          "Interdit en Java"
+        ],
+        "answer": "Partage par tous les objets de la classe (une seule case memoire)",
+        "why": "Un attribut static appartient a la classe, pas a chaque instance.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 48,
+        "group": "Copier un objet, et le mot static",
+        "type": "int",
+        "prompt": "Avec `static int n = 0;` incremente dans le constructeur, que vaut n apres 3 objets ?",
+        "options": [],
+        "answer": "3",
+        "why": "Le compteur est partage : chaque creation l'incremente.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 49,
+        "group": "Copier un objet, et le mot static",
+        "type": "single",
+        "prompt": "Comment accede-t-on a `Math.PI` ?",
+        "options": [
+          "Par le nom de la classe : Math.PI, sans creer d'objet",
+          "En creant un objet : new Math().PI",
+          "C'est impossible",
+          "Avec Math->PI"
+        ],
+        "answer": "Par le nom de la classe : Math.PI, sans creer d'objet",
+        "why": "On prefixe un membre statique du nom de la classe.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 50,
+        "group": "Heritage et extends",
+        "type": "text",
+        "prompt": "Completez : `class Chien ___ Animal { }` pour que Chien herite d'Animal.",
+        "options": [],
+        "answer": "extends",
+        "why": "Le mot-cle extends relie la fille a la mere.",
+        "points": null,
+        "raw": {
+          "format": "Un seul mot.",
+          "mode": "code"
+        }
+      },
+      {
+        "id": 51,
+        "group": "Heritage et extends",
+        "type": "multi",
+        "prompt": "Qu'herite une sous-classe de sa super-classe ?",
+        "options": [
+          "Les attributs",
+          "Les methodes",
+          "Le type (un B est aussi un A)",
+          "Les constructeurs"
+        ],
+        "answer": [
+          "Les attributs",
+          "Les methodes",
+          "Le type (un B est aussi un A)"
+        ],
+        "why": "La fille herite attributs, methodes et type, mais pas les constructeurs.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 52,
+        "group": "Heritage et extends",
+        "type": "vf",
+        "prompt": "Une sous-classe herite des constructeurs de sa super-classe.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Faux",
+        "why": "Les constructeurs ne sont pas herites.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 53,
+        "group": "Heritage et extends",
+        "type": "single",
+        "prompt": "Un attribut private de la mere est-il accessible dans la fille ?",
+        "options": [
+          "Non, private reste enferme dans sa seule classe",
+          "Oui, toujours",
+          "Oui, grace a extends",
+          "Oui si la fille est public"
+        ],
+        "answer": "Non, private reste enferme dans sa seule classe",
+        "why": "La fille herite l'attribut mais ne peut l'atteindre directement.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 54,
+        "group": "Heritage et extends",
+        "type": "drop",
+        "prompt": "Sens de lecture de la hierarchie.",
+        "options": [
+          "Specialisation",
+          "Generalisation",
+          "Encapsulation"
+        ],
+        "answer": [
+          "Specialisation",
+          "Generalisation"
+        ],
+        "why": "Specialiser = descendre ; generaliser = monter.",
+        "points": null,
+        "raw": {
+          "rows": [
+            "Mere vers fille (on precise, on ajoute)",
+            "Fille vers mere (on regroupe le commun)"
+          ]
+        }
+      },
+      {
+        "id": 55,
+        "group": "Heritage et extends",
+        "type": "single",
+        "prompt": "`Animal a; Chien c = new Chien();` Quelle affectation est permise SANS cast ?",
+        "options": [
+          "a = c;",
+          "c = a;",
+          "c = (Animal) a;",
+          "Aucune"
+        ],
+        "answer": "a = c;",
+        "why": "Upcasting (fille vers mere) automatique.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 56,
+        "group": "Heritage et extends",
+        "type": "text",
+        "prompt": "Completez le downcasting : `Chien c = ___ a;` (a est de type Animal).",
+        "options": [],
+        "answer": "(Chien)",
+        "why": "Descendre exige un cast explicite.",
+        "points": null,
+        "raw": {
+          "format": "Le cast, entre parentheses.",
+          "mode": "code"
+        }
+      },
+      {
+        "id": 57,
+        "group": "Redefinition, super et polymorphisme",
+        "type": "single",
+        "prompt": "A quoi sert `super.methode()` ?",
+        "options": [
+          "Appeler la version de la methode definie dans la super-classe",
+          "Creer un nouvel objet",
+          "Rendre la methode statique",
+          "Supprimer la redefinition"
+        ],
+        "answer": "Appeler la version de la methode definie dans la super-classe",
+        "why": "super permet d'executer le comportement de la mere.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 58,
+        "group": "Redefinition, super et polymorphisme",
+        "type": "single",
+        "prompt": "Quelle est la difference entre redefinition et surcharge ?",
+        "options": [
+          "Redefinition : meme signature dans une fille ; surcharge : meme nom, parametres differents dans la meme classe",
+          "Ce sont deux mots pour la meme chose",
+          "La redefinition change le nom de la methode",
+          "La surcharge se fait entre classes seulement"
+        ],
+        "answer": "Redefinition : meme signature dans une fille ; surcharge : meme nom, parametres differents dans la meme classe",
+        "why": "Redefinition (override) = fille, meme signature ; surcharge (overload) = meme nom, parametres differents.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 59,
+        "group": "Redefinition, super et polymorphisme",
+        "type": "text",
+        "prompt": "Sortie exacte du programme ci-dessous.",
+        "options": [],
+        "answer": "Woof",
+        "why": "Java regarde le type effectif (Chien).",
+        "points": null,
+        "raw": {
+          "code": "class Animal {\n    public void crier() { System.out.println(\"Animal...\"); }\n}\nclass Chien extends Animal {\n    @Override public void crier() { System.out.println(\"Woof\"); }\n}\n// ...\nAnimal a = new Chien();\na.crier();",
+          "format": "Ecrivez exactement ce qui s'affiche, sur une seule ligne, avec les espaces.",
+          "mode": "sortie"
+        }
+      },
+      {
+        "id": 60,
+        "group": "Redefinition, super et polymorphisme",
+        "type": "drop",
+        "prompt": "`Personnage g = new Guerrier();` Identifiez chaque type.",
+        "options": [
+          "Personnage",
+          "Guerrier",
+          "Object"
+        ],
+        "answer": [
+          "Personnage",
+          "Guerrier",
+          "Guerrier"
+        ],
+        "why": "Java utilise la resolution dynamique.",
+        "points": null,
+        "raw": {
+          "rows": [
+            "Type apparent (declaration)",
+            "Type effectif (creation)",
+            "Methode reellement executee en Java"
+          ]
+        }
+      },
+      {
+        "id": 61,
+        "group": "Redefinition, super et polymorphisme",
+        "type": "vf",
+        "prompt": "Java utilise la resolution dynamique des liens.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Vrai",
+        "why": "C'est le type effectif qui determine la methode appelee.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 62,
+        "group": "Redefinition, super et polymorphisme",
+        "type": "single",
+        "prompt": "En resolution statique, `g.rencontrer()` avec `Personnage g = new Guerrier();` appellerait :",
+        "options": [
+          "La version de Personnage (type apparent)",
+          "La version de Guerrier (type effectif)",
+          "Une erreur",
+          "Les deux versions"
+        ],
+        "answer": "La version de Personnage (type apparent)",
+        "why": "La resolution statique se base sur le type apparent.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 63,
+        "group": "Constructeurs & heritage, final, instanceof",
+        "type": "text",
+        "prompt": "Mot-cle pour appeler le constructeur de la super-classe.",
+        "options": [],
+        "answer": "super",
+        "why": "super(args) appelle le constructeur de la mere.",
+        "points": null,
+        "raw": {
+          "format": "Un seul mot.",
+          "mode": "code"
+        }
+      },
+      {
+        "id": 64,
+        "group": "Constructeurs & heritage, final, instanceof",
+        "type": "single",
+        "prompt": "Ou doit se placer `super(...)` dans un constructeur ?",
+        "options": [
+          "En toute premiere instruction du constructeur",
+          "A la fin du constructeur",
+          "N'importe ou",
+          "Dans une autre methode"
+        ],
+        "answer": "En toute premiere instruction du constructeur",
+        "why": "super(...) doit etre la premiere instruction.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 65,
+        "group": "Constructeurs & heritage, final, instanceof",
+        "type": "single",
+        "prompt": "Pour `new Sorcier()` avec la hierarchie Personnage > Magicien > Sorcier, quel constructeur s'execute en PREMIER ?",
+        "options": [
+          "Celui de Personnage (la mere la plus haute)",
+          "Celui de Sorcier",
+          "Celui de Magicien",
+          "Aucun"
+        ],
+        "answer": "Celui de Personnage (la mere la plus haute)",
+        "why": "La construction va de la mere vers la fille.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 66,
+        "group": "Constructeurs & heritage, final, instanceof",
+        "type": "multi",
+        "prompt": "Que permet le mot-cle `final` ?",
+        "options": [
+          "Une classe final ne peut pas etre heritee",
+          "Une methode final ne peut pas etre redefinie",
+          "Un attribut final ne peut pas etre modifie apres initialisation",
+          "final rend l'attribut statique",
+          "final supprime l'heritage pour toutes les classes"
+        ],
+        "answer": [
+          "Une classe final ne peut pas etre heritee",
+          "Une methode final ne peut pas etre redefinie",
+          "Un attribut final ne peut pas etre modifie apres initialisation"
+        ],
+        "why": "final verrouille.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 67,
+        "group": "Constructeurs & heritage, final, instanceof",
+        "type": "single",
+        "prompt": "Que renvoie `animal instanceof Chien` si animal pointe reellement un Chien ?",
+        "options": [
+          "true",
+          "false",
+          "null",
+          "Chien"
+        ],
+        "answer": "true",
+        "why": "instanceof teste l'appartenance a une classe.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 68,
+        "group": "Constructeurs & heritage, final, instanceof",
+        "type": "single",
+        "prompt": "Que renvoie `animal.getClass().getSimpleName()` sur un objet Chien ?",
+        "options": [
+          "Chien",
+          "com.monpackage.Chien",
+          "Animal",
+          "Object"
+        ],
+        "answer": "Chien",
+        "why": "getSimpleName() donne le nom court.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 69,
+        "group": "Tableaux dynamiques : ArrayList",
+        "type": "vf",
+        "prompt": "La taille d'un tableau statique peut changer pendant l'execution.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Faux",
+        "why": "Un tableau statique a une taille fixee a la creation.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 70,
+        "group": "Tableaux dynamiques : ArrayList",
+        "type": "single",
+        "prompt": "Quelle structure a une taille variable ?",
+        "options": [
+          "ArrayList",
+          "int[]",
+          "Un tableau declare avec une taille fixe",
+          "Un type primitif"
+        ],
+        "answer": "ArrayList",
+        "why": "ArrayList est un tableau dynamique.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 71,
+        "group": "Tableaux dynamiques : ArrayList",
+        "type": "text",
+        "prompt": "Declarez et initialisez une liste dynamique de String.",
+        "options": [],
+        "answer": "List<String> l = new ArrayList<>();",
+        "why": "On declare avec List et on instancie avec ArrayList.",
+        "points": null,
+        "raw": {
+          "format": "L'instruction complete.",
+          "mode": "code",
+          "accept": [
+            "List<String> l=new ArrayList<String>();",
+            "List<String> l=new ArrayList<>();"
+          ]
+        }
+      },
+      {
+        "id": 72,
+        "group": "Tableaux dynamiques : ArrayList",
+        "type": "single",
+        "prompt": "Entre les chevrons `< >` d'une ArrayList, on met :",
+        "options": [
+          "Un type objet (Integer, Double, String...)",
+          "Un type primitif (int, double)",
+          "Le nom de la classe courante",
+          "Rien"
+        ],
+        "answer": "Un type objet (Integer, Double, String...)",
+        "why": "Une collection stocke des objets.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 73,
+        "group": "Tableaux dynamiques : ArrayList",
+        "type": "drop",
+        "prompt": "Associez chaque methode d'ArrayList a son action.",
+        "options": [
+          "Ajoute v a la fin",
+          "Renvoie l'element d'indice i",
+          "Nombre d'elements",
+          "Supprime l'element d'indice i",
+          "Trie la liste"
+        ],
+        "answer": [
+          "Ajoute v a la fin",
+          "Renvoie l'element d'indice i",
+          "Nombre d'elements",
+          "Supprime l'element d'indice i"
+        ],
+        "why": "Methodes de base d'une ArrayList.",
+        "points": null,
+        "raw": {
+          "rows": [
+            "add(v)",
+            "get(i)",
+            "size()",
+            "remove(i)"
+          ]
+        }
+      },
+      {
+        "id": 74,
+        "group": "Tableaux dynamiques : ArrayList",
+        "type": "single",
+        "prompt": "Pour deux Integer de valeur 2000, `l.get(0) == l.get(1)` vaut :",
+        "options": [
+          "false",
+          "true",
+          "null",
+          "Une erreur"
+        ],
+        "answer": "false",
+        "why": "Ce sont deux objets Integer : == compare les adresses.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 75,
+        "group": "Familles de collections et architecture",
+        "type": "drop",
+        "prompt": "Que garantit chaque famille ?",
+        "options": [
+          "Ordonnee, doublons autorises",
+          "Pas de doublons",
+          "Couples cle-valeur",
+          "Toujours triee par ordre croissant"
+        ],
+        "answer": [
+          "Ordonnee, doublons autorises",
+          "Pas de doublons",
+          "Couples cle-valeur"
+        ],
+        "why": "List : ordre + doublons ; Set : unicite ; Map : cle-valeur.",
+        "points": null,
+        "raw": {
+          "rows": [
+            "List",
+            "Set",
+            "Map"
+          ]
+        }
+      },
+      {
+        "id": 76,
+        "group": "Familles de collections et architecture",
+        "type": "single",
+        "prompt": "ArrayList implemente quelle interface ?",
+        "options": [
+          "List",
+          "Set",
+          "Map",
+          "Queue"
+        ],
+        "answer": "List",
+        "why": "ArrayList fait partie de la famille List.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 77,
+        "group": "Familles de collections et architecture",
+        "type": "single",
+        "prompt": "Quelle est la meilleure facon d'organiser une collection ?",
+        "options": [
+          "La placer dans une classe a part qui expose ajouter(), afficher()...",
+          "La laisser dans le main",
+          "Utiliser un tableau statique dans le main",
+          "Ne pas l'encapsuler"
+        ],
+        "answer": "La placer dans une classe a part qui expose ajouter(), afficher()...",
+        "why": "Une classe a part separe la logique metier du main.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 78,
+        "group": "Familles de collections et architecture",
+        "type": "single",
+        "prompt": "Quelle relation UML relie une classe a la collection qu'elle contient ?",
+        "options": [
+          "L'agregation (losange)",
+          "L'heritage (triangle)",
+          "La realisation (pointilles)",
+          "La dependance"
+        ],
+        "answer": "L'agregation (losange)",
+        "why": "Le losange marque l'agregation.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 79,
+        "group": "Classes et methodes abstraites",
+        "type": "text",
+        "prompt": "Mot-cle pour declarer une classe ou une methode abstraite.",
+        "options": [],
+        "answer": "abstract",
+        "why": "abstract devant la classe et devant chaque methode sans corps.",
+        "points": null,
+        "raw": {
+          "format": "Un seul mot.",
+          "mode": "code"
+        }
+      },
+      {
+        "id": 80,
+        "group": "Classes et methodes abstraites",
+        "type": "vf",
+        "prompt": "Une classe abstraite peut etre instanciee avec new.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Faux",
+        "why": "Une classe abstraite est incomplete : on ne peut pas faire new dessus.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 81,
+        "group": "Classes et methodes abstraites",
+        "type": "single",
+        "prompt": "Une sous-classe qui n'implemente PAS toutes les methodes abstraites :",
+        "options": [
+          "Reste abstraite (non instanciable)",
+          "Compile et s'instancie normalement",
+          "Provoque une erreur dans la mere",
+          "Devient une interface"
+        ],
+        "answer": "Reste abstraite (non instanciable)",
+        "why": "Tant qu'il manque une definition, la sous-classe reste abstraite.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 82,
+        "group": "Classes et methodes abstraites",
+        "type": "multi",
+        "prompt": "A propos d'une classe abstraite :",
+        "options": [
+          "Elle peut contenir des methodes abstraites (sans corps)",
+          "Elle peut contenir des methodes concretes (avec corps)",
+          "Elle sert de modele aux sous-classes",
+          "Toutes ses methodes sont forcement concretes",
+          "On peut l'instancier avec new"
+        ],
+        "answer": [
+          "Elle peut contenir des methodes abstraites (sans corps)",
+          "Elle peut contenir des methodes concretes (avec corps)",
+          "Elle sert de modele aux sous-classes"
+        ],
+        "why": "Elle melange methodes abstraites et concretes.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 83,
+        "group": "Classes et methodes abstraites",
+        "type": "text",
+        "prompt": "Sortie exacte du programme ci-dessous.",
+        "options": [],
+        "answer": "b vaut : 0",
+        "why": "A() appelle m() avant que B() n'ait fait b=1.",
+        "points": null,
+        "raw": {
+          "code": "abstract class A {\n    public abstract void m();\n    public A() { m(); }\n}\nclass B extends A {\n    private int b;\n    public B() { b = 1; }\n    public void m() { System.out.println(\"b vaut : \" + b); }\n}\n// ...\nB obj = new B();",
+          "format": "Ecrivez exactement ce qui s'affiche, sur une seule ligne, avec les espaces.",
+          "mode": "sortie"
+        }
+      },
+      {
+        "id": 84,
+        "group": "Les interfaces",
+        "type": "single",
+        "prompt": "Pourquoi les interfaces existent-elles en Java ?",
+        "options": [
+          "Pour contourner l'absence d'heritage multiple et imposer un contrat commun",
+          "Pour accelerer la JVM",
+          "Pour remplacer les constructeurs",
+          "Pour creer des objets plus vite"
+        ],
+        "answer": "Pour contourner l'absence d'heritage multiple et imposer un contrat commun",
+        "why": "Une classe peut implementer plusieurs interfaces.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 85,
+        "group": "Les interfaces",
+        "type": "text",
+        "prompt": "Completez : `class Balle ___ Graphique { }` pour que Balle respecte l'interface.",
+        "options": [],
+        "answer": "implements",
+        "why": "implements relie une classe a une interface.",
+        "points": null,
+        "raw": {
+          "format": "Un seul mot.",
+          "mode": "code"
+        }
+      },
+      {
+        "id": 86,
+        "group": "Les interfaces",
+        "type": "vf",
+        "prompt": "On peut creer un objet directement avec `new` sur une interface.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Faux",
+        "why": "Une interface n'a pas de constructeur.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 87,
+        "group": "Les interfaces",
+        "type": "single",
+        "prompt": "Combien de classes et d'interfaces une classe peut-elle avoir ?",
+        "options": [
+          "Heriter d'1 seule classe, mais implementer plusieurs interfaces",
+          "Heriter de plusieurs classes",
+          "Implementer 1 seule interface",
+          "Ni heriter ni implementer"
+        ],
+        "answer": "Heriter d'1 seule classe, mais implementer plusieurs interfaces",
+        "why": "extends une seule classe ; implements autant d'interfaces que necessaire.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 88,
+        "group": "Les interfaces",
+        "type": "single",
+        "prompt": "Une classe qui implemente une interface doit :",
+        "options": [
+          "Redefinir toutes ses methodes, sinon etre declaree abstraite",
+          "N'en redefinir aucune",
+          "Les rendre privees",
+          "Heriter de l'interface avec extends"
+        ],
+        "answer": "Redefinir toutes ses methodes, sinon etre declaree abstraite",
+        "why": "Implementer a moitie le contrat laisse la classe incomplete.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 89,
+        "group": "Les interfaces",
+        "type": "drop",
+        "prompt": "Associez chaque relation a sa formule.",
+        "options": [
+          "est-un",
+          "a-un",
+          "se-comporte-comme",
+          "contient-un"
+        ],
+        "answer": [
+          "est-un",
+          "a-un",
+          "se-comporte-comme"
+        ],
+        "why": "est-un (heritage), a-un (attribut), se-comporte-comme (interface).",
+        "points": null,
+        "raw": {
+          "rows": [
+            "Heritage",
+            "Attribut (delegation)",
+            "Interface"
+          ]
+        }
+      },
+      {
+        "id": 90,
+        "group": "Exceptions : hierarchie et try / catch",
+        "type": "single",
+        "prompt": "Que se passe-t-il pour le code situe apres une exception non geree ?",
+        "options": [
+          "Il est ignore : le programme s'arrete",
+          "Il s'execute quand meme",
+          "Il renvoie 0",
+          "Il se repare tout seul"
+        ],
+        "answer": "Il est ignore : le programme s'arrete",
+        "why": "Des que l'exception est levee, l'execution s'arrete.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 91,
+        "group": "Exceptions : hierarchie et try / catch",
+        "type": "drop",
+        "prompt": "Associez chaque famille de Throwable a sa nature.",
+        "options": [
+          "Erreur fatale, non geree (unchecked)",
+          "Doit etre geree par le programmeur",
+          "Non verifiee par le compilateur",
+          "Toujours sans gravite"
+        ],
+        "answer": [
+          "Erreur fatale, non geree (unchecked)",
+          "Doit etre geree par le programmeur",
+          "Non verifiee par le compilateur"
+        ],
+        "why": "Error : fatale ; Exception : checked ; RuntimeException : unchecked.",
+        "points": null,
+        "raw": {
+          "rows": [
+            "Error",
+            "Exception (checked)",
+            "RuntimeException"
+          ]
+        }
+      },
+      {
+        "id": 92,
+        "group": "Exceptions : hierarchie et try / catch",
+        "type": "text",
+        "prompt": "Classe racine de toutes les erreurs et exceptions en Java.",
+        "options": [],
+        "answer": "Throwable",
+        "why": "exception herite de Throwable.",
+        "points": null,
+        "raw": {
+          "format": "Le nom de la classe.",
+          "mode": "code"
+        }
+      },
+      {
+        "id": 93,
+        "group": "Exceptions : hierarchie et try / catch",
+        "type": "drop",
+        "prompt": "Associez chaque methode a son role.",
+        "options": [
+          "Renvoie le message d'erreur",
+          "Affiche la trace complete",
+          "Ferme le programme"
+        ],
+        "answer": [
+          "Renvoie le message d'erreur",
+          "Affiche la trace complete"
+        ],
+        "why": "getMessage() : message court ; printStackTrace() : trace complete.",
+        "points": null,
+        "raw": {
+          "rows": [
+            "getMessage()",
+            "printStackTrace()"
+          ]
+        }
+      },
+      {
+        "id": 94,
+        "group": "Exceptions : hierarchie et try / catch",
+        "type": "order",
+        "prompt": "Dans quel ordre placer ces deux catch ?",
+        "options": [],
+        "answer": [
+          "1",
+          "2"
+        ],
+        "why": "Du plus precis au plus general.",
+        "points": null,
+        "raw": {
+          "rows": [
+            "catch (ArithmeticException e)",
+            "catch (Exception e)"
+          ]
+        }
+      },
+      {
+        "id": 95,
+        "group": "Exceptions : hierarchie et try / catch",
+        "type": "single",
+        "prompt": "Un bloc try doit etre suivi de :",
+        "options": [
+          "Au moins un bloc catch",
+          "Un finally obligatoire",
+          "Un throw",
+          "Rien"
+        ],
+        "answer": "Au moins un bloc catch",
+        "why": "Tout try doit avoir au moins un catch.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 96,
+        "group": "throw, throws, finally et exceptions personnalisees",
+        "type": "drop",
+        "prompt": "Distinguez throw et throws.",
+        "options": [
+          "Instruction qui lance une exception",
+          "Clause a l'entete qui declare qu'une methode peut en lancer",
+          "Bloc de menage execute toujours"
+        ],
+        "answer": [
+          "Instruction qui lance une exception",
+          "Clause a l'entete qui declare qu'une methode peut en lancer"
+        ],
+        "why": "throw dans le corps lance ; throws a l'entete declare.",
+        "points": null,
+        "raw": {
+          "rows": [
+            "throw",
+            "throws"
+          ]
+        }
+      },
+      {
+        "id": 97,
+        "group": "throw, throws, finally et exceptions personnalisees",
+        "type": "vf",
+        "prompt": "Le bloc finally s'execute uniquement lorsqu'une exception est levee.",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": "Faux",
+        "why": "finally s'execute toujours.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 98,
+        "group": "throw, throws, finally et exceptions personnalisees",
+        "type": "single",
+        "prompt": "A quoi sert le bloc finally ?",
+        "options": [
+          "Executer du code dans tous les cas (fermer fichiers, connexions)",
+          "Attraper l'exception",
+          "Lancer l'exception",
+          "Declarer l'exception a l'entete"
+        ],
+        "answer": "Executer du code dans tous les cas (fermer fichiers, connexions)",
+        "why": "finally garantit l'execution d'un nettoyage.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 99,
+        "group": "throw, throws, finally et exceptions personnalisees",
+        "type": "text",
+        "prompt": "Ecrivez l'instruction qui lance une Exception avec le message \"Valeur invalide\".",
+        "options": [],
+        "answer": "throw new Exception(\"Valeur invalide\");",
+        "why": "throw new Exception(message) cree et lance l'objet exception.",
+        "points": null,
+        "raw": {
+          "format": "L'instruction complete.",
+          "mode": "code",
+          "accept": [
+            "throw new Exception(\"Valeur invalide\")"
+          ]
+        }
+      },
+      {
+        "id": 100,
+        "group": "throw, throws, finally et exceptions personnalisees",
+        "type": "single",
+        "prompt": "Une exception personnalisee est avant tout :",
+        "options": [
+          "Une sous-classe de Exception",
+          "une interface",
+          "une classe abstraite obligatoire",
+          "un type primitif"
+        ],
+        "answer": "Une sous-classe de Exception",
+        "why": "On cree sa propre exception en etendant Exception.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 101,
+        "group": "throw, throws, finally et exceptions personnalisees",
+        "type": "single",
+        "prompt": "Dans l'exemple Ville, apres un catch, `System.out.println(v)` avec v reste null provoque :",
+        "options": [
+          "une NullPointerException",
+          "une ArithmeticException",
+          "rien du tout",
+          "le message d'erreur initial"
+        ],
+        "answer": "une NullPointerException",
+        "why": "L'instanciation a echoue, v vaut null.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 102,
+        "group": "Etude de cas : flotte de vehicules",
+        "type": "single",
+        "prompt": "Quelle classe est abstraite ?",
+        "options": [
+          "Vehicule",
+          "Moto",
+          "Camion",
+          "Flotte"
+        ],
+        "answer": "Vehicule",
+        "why": "Vehicule a une methode abstraite coutParKm().",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 103,
+        "group": "Etude de cas : flotte de vehicules",
+        "type": "cells",
+        "prompt": "Completez le cout par km de chaque vehicule (Camion a une charge de 10 tonnes).",
+        "options": [],
+        "answer": [
+          "2.0",
+          "10.0",
+          "1.0"
+        ],
+        "why": "Moto : 2.0 ; Camion : 5.0 + 10*0.5 = 10.0 ; VoitureElectrique : 1.0.",
+        "points": null,
+        "raw": {
+          "rows": [
+            [
+              "Moto",
+              "=2.0"
+            ],
+            [
+              "Camion (charge 10)",
+              "=10.0"
+            ],
+            [
+              "VoitureElectrique",
+              "=1.0"
+            ]
+          ],
+          "head": [
+            "Vehicule",
+            "coutParKm()"
+          ]
+        }
+      },
+      {
+        "id": 104,
+        "group": "Etude de cas : flotte de vehicules",
+        "type": "int",
+        "prompt": "Cout total d'un trajet de 100 km pour la Moto, le Camion (charge 10) et la VoitureElectrique reunis.",
+        "options": [],
+        "answer": "1300",
+        "why": "2*100 + 10*100 + 1*100 = 1300.",
+        "points": null,
+        "raw": {
+          "format": "Format exact : un entier, sans unite",
+          "mode": "format"
+        }
+      },
+      {
+        "id": 105,
+        "group": "Etude de cas : flotte de vehicules",
+        "type": "single",
+        "prompt": "rechargerTous() parcourt la flotte avec `if (v instanceof Rechargeable)`. Combien repondent ?",
+        "options": [
+          "Un seul : la VoitureElectrique",
+          "Les trois",
+          "Aucun",
+          "La Moto et le Camion"
+        ],
+        "answer": "Un seul : la VoitureElectrique",
+        "why": "Seule VoitureElectrique implemente Rechargeable.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 106,
+        "group": "Etude de cas : flotte de vehicules",
+        "type": "single",
+        "prompt": "Si le constructeur de Camion fait `if (charge < 0) throw new ChargeInvalideException(...)`, creer un Camion de charge -5 :",
+        "options": [
+          "leve une ChargeInvalideException",
+          "cree l'objet avec charge 0",
+          "renvoie null",
+          "est ignore"
+        ],
+        "answer": "leve une ChargeInvalideException",
+        "why": "La condition detecte la charge negative et lance l'exception.",
+        "points": null,
+        "raw": {}
+      },
+      {
+        "id": 107,
+        "group": "Etude de cas : flotte de vehicules",
+        "type": "dnd",
+        "prompt": "Classez chaque notion selon le mecanisme Java illustre.",
+        "options": [],
+        "answer": [
+          "Heritage / polymorphisme",
+          "Heritage / polymorphisme",
+          "Interface",
+          "Interface"
+        ],
+        "why": "coutParKm redefinie = polymorphisme ; Rechargeable = contrat d'interface.",
+        "points": null,
+        "raw": {
+          "cats": [
+            "Heritage / polymorphisme",
+            "Interface"
+          ],
+          "items": [
+            "coutParKm() redefinie dans chaque sous-classe",
+            "coutTrajet() appelle la bonne version",
+            "Rechargeable impose recharger()",
+            "instanceof Rechargeable"
+          ]
+        }
+      }
+    ]
+  }
+]

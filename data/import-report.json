@@ -1,0 +1,1203 @@
+{
+  "exams": [
+    {
+      "id": "analyse-s1",
+      "source": "1st year/Analyse Numérique/questions.js",
+      "questions": 81
+    },
+    {
+      "id": "archi-cours",
+      "source": "1st year/Architecture d'ordinateurs/archi ds/index.html",
+      "questions": 163
+    },
+    {
+      "id": "archi-examen",
+      "source": "1st year/Architecture d'ordinateurs/Archi Exam/questions.js",
+      "questions": 188
+    },
+    {
+      "id": "competence",
+      "source": "1st year/Compétence numérique/index.html",
+      "questions": 120
+    },
+    {
+      "id": "analyse-s3-1",
+      "source": "2nd year/Analyse exam/Exam 1/questions.js",
+      "questions": 10
+    },
+    {
+      "id": "analyse-s3-2",
+      "source": "2nd year/Analyse exam/Exam 2/questions.js",
+      "questions": 160
+    },
+    {
+      "id": "gestion",
+      "source": "2nd year/Gestion projets exam/questions.js",
+      "questions": 120
+    },
+    {
+      "id": "java",
+      "source": "2nd year/Java/questions.js",
+      "questions": 107
+    },
+    {
+      "id": "proba-cours",
+      "source": "2nd year/Probabilités exam/exam proba/questions.js",
+      "questions": 289
+    },
+    {
+      "id": "proba-tableau",
+      "source": "2nd year/Probabilités exam/New folder/quiz_probabilites.html",
+      "questions": 91
+    },
+    {
+      "id": "uml",
+      "source": "2nd year/UML exam/index.html",
+      "questions": 105
+    },
+    {
+      "id": "uml-archive",
+      "source": "2nd year/UML exam/UML.zip!index.html",
+      "questions": 90
+    }
+  ],
+  "issues": [
+    {
+      "exam": "analyse-s3-1",
+      "question": 1,
+      "issue": "Explication absente dans la source"
+    },
+    {
+      "exam": "analyse-s3-1",
+      "question": 2,
+      "issue": "Explication absente dans la source"
+    },
+    {
+      "exam": "analyse-s3-1",
+      "question": 3,
+      "issue": "Explication absente dans la source"
+    },
+    {
+      "exam": "analyse-s3-1",
+      "question": 4,
+      "issue": "Explication absente dans la source"
+    },
+    {
+      "exam": "analyse-s3-1",
+      "question": 5,
+      "issue": "Explication absente dans la source"
+    },
+    {
+      "exam": "analyse-s3-1",
+      "question": 6,
+      "issue": "Explication absente dans la source"
+    },
+    {
+      "exam": "analyse-s3-1",
+      "question": 7,
+      "issue": "Explication absente dans la source"
+    },
+    {
+      "exam": "analyse-s3-1",
+      "question": 8,
+      "issue": "Explication absente dans la source"
+    },
+    {
+      "exam": "analyse-s3-1",
+      "question": 9,
+      "issue": "Explication absente dans la source"
+    },
+    {
+      "exam": "analyse-s3-1",
+      "question": 10,
+      "issue": "Explication absente dans la source"
+    },
+    {
+      "exam": "proba-cours",
+      "question": 273,
+      "issue": "Énoncé et choix identiques à la question 123",
+      "sameAnswer": true
+    },
+    {
+      "exam": "proba-cours",
+      "question": 276,
+      "issue": "Énoncé et choix identiques à la question 126",
+      "sameAnswer": true
+    }
+  ],
+  "overlaps": [
+    {
+      "first": [
+        "uml",
+        1
+      ],
+      "second": [
+        "uml-archive",
+        1
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        2
+      ],
+      "second": [
+        "uml-archive",
+        2
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        3
+      ],
+      "second": [
+        "uml-archive",
+        3
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        4
+      ],
+      "second": [
+        "uml-archive",
+        4
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        5
+      ],
+      "second": [
+        "uml-archive",
+        5
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        6
+      ],
+      "second": [
+        "uml-archive",
+        6
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        7
+      ],
+      "second": [
+        "uml-archive",
+        7
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        8
+      ],
+      "second": [
+        "uml-archive",
+        8
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        9
+      ],
+      "second": [
+        "uml-archive",
+        9
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        10
+      ],
+      "second": [
+        "uml-archive",
+        10
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        11
+      ],
+      "second": [
+        "uml-archive",
+        11
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        12
+      ],
+      "second": [
+        "uml-archive",
+        12
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        13
+      ],
+      "second": [
+        "uml-archive",
+        13
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        14
+      ],
+      "second": [
+        "uml-archive",
+        14
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        15
+      ],
+      "second": [
+        "uml-archive",
+        15
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        16
+      ],
+      "second": [
+        "uml-archive",
+        16
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        17
+      ],
+      "second": [
+        "uml-archive",
+        17
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        18
+      ],
+      "second": [
+        "uml-archive",
+        18
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        19
+      ],
+      "second": [
+        "uml-archive",
+        19
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        20
+      ],
+      "second": [
+        "uml-archive",
+        20
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        21
+      ],
+      "second": [
+        "uml-archive",
+        21
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        22
+      ],
+      "second": [
+        "uml-archive",
+        22
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        23
+      ],
+      "second": [
+        "uml-archive",
+        23
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        24
+      ],
+      "second": [
+        "uml-archive",
+        24
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        25
+      ],
+      "second": [
+        "uml-archive",
+        25
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        26
+      ],
+      "second": [
+        "uml-archive",
+        26
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        27
+      ],
+      "second": [
+        "uml-archive",
+        27
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        28
+      ],
+      "second": [
+        "uml-archive",
+        28
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        29
+      ],
+      "second": [
+        "uml-archive",
+        29
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        30
+      ],
+      "second": [
+        "uml-archive",
+        30
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        31
+      ],
+      "second": [
+        "uml-archive",
+        31
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        32
+      ],
+      "second": [
+        "uml-archive",
+        32
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        33
+      ],
+      "second": [
+        "uml-archive",
+        33
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        34
+      ],
+      "second": [
+        "uml-archive",
+        34
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        35
+      ],
+      "second": [
+        "uml-archive",
+        35
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        36
+      ],
+      "second": [
+        "uml-archive",
+        36
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        37
+      ],
+      "second": [
+        "uml-archive",
+        37
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        38
+      ],
+      "second": [
+        "uml-archive",
+        38
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        39
+      ],
+      "second": [
+        "uml-archive",
+        39
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        40
+      ],
+      "second": [
+        "uml-archive",
+        40
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        41
+      ],
+      "second": [
+        "uml-archive",
+        41
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        42
+      ],
+      "second": [
+        "uml-archive",
+        42
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        43
+      ],
+      "second": [
+        "uml-archive",
+        43
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        44
+      ],
+      "second": [
+        "uml-archive",
+        44
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        45
+      ],
+      "second": [
+        "uml-archive",
+        45
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        46
+      ],
+      "second": [
+        "uml-archive",
+        46
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        47
+      ],
+      "second": [
+        "uml-archive",
+        47
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        48
+      ],
+      "second": [
+        "uml-archive",
+        48
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        49
+      ],
+      "second": [
+        "uml-archive",
+        49
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        50
+      ],
+      "second": [
+        "uml-archive",
+        50
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        51
+      ],
+      "second": [
+        "uml-archive",
+        51
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        52
+      ],
+      "second": [
+        "uml-archive",
+        52
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        53
+      ],
+      "second": [
+        "uml-archive",
+        53
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        54
+      ],
+      "second": [
+        "uml-archive",
+        54
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        55
+      ],
+      "second": [
+        "uml-archive",
+        55
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        56
+      ],
+      "second": [
+        "uml-archive",
+        56
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        57
+      ],
+      "second": [
+        "uml-archive",
+        57
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        58
+      ],
+      "second": [
+        "uml-archive",
+        58
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        59
+      ],
+      "second": [
+        "uml-archive",
+        59
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        60
+      ],
+      "second": [
+        "uml-archive",
+        60
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        61
+      ],
+      "second": [
+        "uml-archive",
+        61
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        62
+      ],
+      "second": [
+        "uml-archive",
+        62
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        63
+      ],
+      "second": [
+        "uml-archive",
+        63
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        64
+      ],
+      "second": [
+        "uml-archive",
+        64
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        65
+      ],
+      "second": [
+        "uml-archive",
+        65
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        66
+      ],
+      "second": [
+        "uml-archive",
+        66
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        67
+      ],
+      "second": [
+        "uml-archive",
+        67
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        68
+      ],
+      "second": [
+        "uml-archive",
+        68
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        69
+      ],
+      "second": [
+        "uml-archive",
+        69
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        70
+      ],
+      "second": [
+        "uml-archive",
+        70
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        71
+      ],
+      "second": [
+        "uml-archive",
+        71
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        72
+      ],
+      "second": [
+        "uml-archive",
+        72
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        73
+      ],
+      "second": [
+        "uml-archive",
+        73
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        74
+      ],
+      "second": [
+        "uml-archive",
+        74
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        75
+      ],
+      "second": [
+        "uml-archive",
+        75
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        76
+      ],
+      "second": [
+        "uml-archive",
+        76
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        77
+      ],
+      "second": [
+        "uml-archive",
+        77
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        78
+      ],
+      "second": [
+        "uml-archive",
+        78
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        79
+      ],
+      "second": [
+        "uml-archive",
+        79
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        80
+      ],
+      "second": [
+        "uml-archive",
+        80
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        81
+      ],
+      "second": [
+        "uml-archive",
+        81
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        82
+      ],
+      "second": [
+        "uml-archive",
+        82
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        83
+      ],
+      "second": [
+        "uml-archive",
+        83
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        84
+      ],
+      "second": [
+        "uml-archive",
+        84
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        85
+      ],
+      "second": [
+        "uml-archive",
+        85
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        86
+      ],
+      "second": [
+        "uml-archive",
+        86
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        87
+      ],
+      "second": [
+        "uml-archive",
+        87
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        88
+      ],
+      "second": [
+        "uml-archive",
+        88
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        89
+      ],
+      "second": [
+        "uml-archive",
+        89
+      ],
+      "sameAnswer": true
+    },
+    {
+      "first": [
+        "uml",
+        90
+      ],
+      "second": [
+        "uml-archive",
+        90
+      ],
+      "sameAnswer": true
+    }
+  ],
+  "archives": [
+    {
+      "file": "1st year\\Analyse Numérique\\Analyse Numérique.zip",
+      "entries": [
+        {
+          "entry": "app.js",
+          "matchesSibling": true
+        },
+        {
+          "entry": "index.html",
+          "matchesSibling": true
+        },
+        {
+          "entry": "questions.js",
+          "matchesSibling": true
+        },
+        {
+          "entry": "style.css",
+          "matchesSibling": true
+        }
+      ]
+    },
+    {
+      "file": "1st year\\Architecture d'ordinateurs\\Archi Exam\\Archi.zip",
+      "entries": [
+        {
+          "entry": "index.html",
+          "matchesSibling": true
+        },
+        {
+          "entry": "app.js",
+          "matchesSibling": true
+        },
+        {
+          "entry": "questions.js",
+          "matchesSibling": true
+        },
+        {
+          "entry": "style.css",
+          "matchesSibling": true
+        }
+      ]
+    },
+    {
+      "file": "1st year\\Compétence numérique\\Compétence numérique.zip",
+      "entries": [
+        {
+          "entry": "index.html",
+          "matchesSibling": true
+        }
+      ]
+    },
+    {
+      "file": "2nd year\\Probabilités exam\\exam proba\\proba.zip",
+      "entries": [
+        {
+          "entry": "app.js",
+          "matchesSibling": true
+        },
+        {
+          "entry": "index.html",
+          "matchesSibling": true
+        },
+        {
+          "entry": "questions.js",
+          "matchesSibling": true
+        },
+        {
+          "entry": "style.css",
+          "matchesSibling": true
+        }
+      ]
+    },
+    {
+      "file": "2nd year\\UML exam\\UML.zip",
+      "entries": [
+        {
+          "entry": "index.html",
+          "matchesSibling": false
+        }
+      ]
+    }
+  ]
+}

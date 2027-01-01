@@ -1,0 +1,133 @@
+{
+  "mappings": [
+    {
+      "exam": "analyse-s1",
+      "originalSubject": "Analyse numérique",
+      "originalTitle": "Exercices par chapitre",
+      "module": "analyse",
+      "moduleName": "Analyse",
+      "semester": 1,
+      "namingNote": "Analyse numérique est rattaché au module Analyse. Le titre original est conservé."
+    },
+    {
+      "exam": "archi-cours",
+      "originalSubject": "Architecture des ordinateurs",
+      "originalTitle": "Entraînement par cours",
+      "module": "architecture",
+      "moduleName": "Architecture des ordinateurs",
+      "semester": 1,
+      "namingNote": null
+    },
+    {
+      "exam": "archi-examen",
+      "originalSubject": "Architecture des ordinateurs",
+      "originalTitle": "Examen d’entraînement",
+      "module": "architecture",
+      "moduleName": "Architecture des ordinateurs",
+      "semester": 1,
+      "namingNote": null
+    },
+    {
+      "exam": "competence",
+      "originalSubject": "Compétence numérique",
+      "originalTitle": "QCM de révision",
+      "module": "competences-numeriques",
+      "moduleName": "Compétences numériques",
+      "semester": 1,
+      "namingNote": null
+    },
+    {
+      "exam": "analyse-s3-1",
+      "originalSubject": "Analyse numérique",
+      "originalTitle": "Examen 1",
+      "module": "analyse-numerique",
+      "moduleName": "Analyse Numérique",
+      "semester": 3,
+      "namingNote": null
+    },
+    {
+      "exam": "analyse-s3-2",
+      "originalSubject": "Analyse numérique",
+      "originalTitle": "Examen 2 · Interpolation polynomiale",
+      "module": "analyse-numerique",
+      "moduleName": "Analyse Numérique",
+      "semester": 3,
+      "namingNote": null
+    },
+    {
+      "exam": "gestion",
+      "originalSubject": "Gestion de projets",
+      "originalTitle": "Examen d’entraînement",
+      "module": "gestion-projets",
+      "moduleName": "Gestion de projets",
+      "semester": 3,
+      "namingNote": null
+    },
+    {
+      "exam": "proba-cours",
+      "originalSubject": "Probabilités",
+      "originalTitle": "Examen d’entraînement",
+      "module": "probabilites",
+      "moduleName": "Probabilités",
+      "semester": 3,
+      "namingNote": null
+    },
+    {
+      "exam": "proba-tableau",
+      "originalSubject": "Probabilités",
+      "originalTitle": "Entraînement S3 · Tableau",
+      "module": "probabilites",
+      "moduleName": "Probabilités",
+      "semester": 3,
+      "namingNote": null
+    },
+    {
+      "exam": "java",
+      "originalSubject": "Java / POO",
+      "originalTitle": "Examen d’entraînement",
+      "module": "poo",
+      "moduleName": "Programmation Orientée Objet",
+      "semester": 3,
+      "namingNote": null
+    },
+    {
+      "exam": "uml",
+      "originalSubject": "UML",
+      "originalTitle": "Quiz pratique",
+      "module": "uml",
+      "moduleName": "UML – Analyse et Conception Orientée Objet",
+      "semester": 3,
+      "namingNote": null
+    },
+    {
+      "exam": "uml-archive",
+      "originalSubject": "UML",
+      "originalTitle": "Quiz pratique · Version archivée",
+      "module": "uml",
+      "moduleName": "UML – Analyse et Conception Orientée Objet",
+      "semester": 3,
+      "namingNote": null
+    }
+  ],
+  "emptyModules": [
+    "algorithmique",
+    "francais",
+    "programmation-c",
+    "python",
+    "systemes-information",
+    "algebre",
+    "bdd-relationnelles",
+    "developpement-web",
+    "programmation-structuree",
+    "reseaux",
+    "systemes-exploitation",
+    "intelligence-artificielle",
+    "machine-learning",
+    "deep-learning",
+    "analyse-donnees",
+    "bdd-avancees",
+    "entrepreneuriat",
+    "droit-travail",
+    "pfe"
+  ]
+}
